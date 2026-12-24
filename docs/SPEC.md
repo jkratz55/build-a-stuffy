@@ -5,7 +5,7 @@
 | **Status** | M0–M3 built, and M4 done as far as it can be on a simulator (see §12). G1 approved 2026-12-24. Still open: G2 (play-test), G3 (art review), listening to the sounds, and the run on a real iPad (§7.4, G4). |
 | **Date** | 2026-12-24 |
 | **Working title** | Stuffie Studio (repo / Xcode target codename: `Build A Bear`) |
-| **Platform** | iPadOS 27.3+, iPad only, SwiftUI + SwiftData, fully offline |
+| **Platform** | iPadOS 27.0+, iPad only, SwiftUI + SwiftData, fully offline |
 | **Audience for this doc** | (1) a human reviewer approving scope and look, (2) coding agents implementing the work packages in §9 |
 
 **How to read this.** §1–§5 say *what* the game is and how it should look and feel. §6–§8 say *how* it is built. §9 breaks the build into work packages an agent can pick up independently. §11 lists the decisions that still need a human answer — each has a default, so work is not blocked.
@@ -461,7 +461,7 @@ Audio files must be CC0 or generated for this project; record each file's source
 
 ### 6.1 Project facts (verified against the repo on 2026-12-24)
 
-- Xcode 27.3; deployment target iOS 27.3; Swift language mode 5 with `SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor` and approachable concurrency on the app target.
+- Xcode 27.3; deployment target iOS 27.0 (lowered from the template's 27.3 on 2026-12-24 — see §12.9); Swift language mode 5 with `SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor` and approachable concurrency on the app target.
 - Bundle ID `com.github.jkratz55.Build-A-Bear`; targets `Build A Bear`, `Build A BearTests` (Swift Testing), `Build A BearUITests`.
 - The project file is the new folder-based format (`Build A Bear.xcodeproj/project.xcproj`): **every file placed under `Build A Bear/` automatically belongs to the app target.** Agents add files by creating them in the right folder and should not need to edit the project file except for build settings.
 - The app currently contains only the SwiftData template (`Item.swift`, `ContentView.swift`), to be removed in WP-01.
@@ -676,7 +676,7 @@ enum LayerResolver {
 - `INFOPLIST_KEY_CFBundleDisplayName = "Stuffie Studio"`.
 - Keep all four iPad orientations.
 - Light appearance only (`.preferredColorScheme(.light)` at the root).
-- Do not change the deployment target, bundle IDs, or team.
+- Do not change the bundle IDs or team. The deployment target is iOS 27.0 on all three targets; do not raise it without a reason.
 
 ---
 
@@ -978,7 +978,13 @@ Performance, **simulator only** — these are not the §6.9 device measurements:
 
 Still to do by a person, on a real iPad (§7.4): finish the loop without adult help, rotate and resize mid-flow, force-quit mid-dressing, try VoiceOver and Reduce Motion once each, and listen to the sounds.
 
-### 12.9 Known rough edges
+### 12.9 Minimum iOS version (2026-12-24)
+
+The deployment target is **iOS 27.0**, so the game installs on any iPad running iPadOS 27. It is set on each of the three targets; the project-level default in the project file still reads 27.3 and is overridden by them.
+
+How it was checked: the app compiles for 27.0 with no availability errors or warnings, and all 92 unit tests plus the golden-path UI test pass on an **iOS 27.2** simulator as well as on 27.3. iOS 27.0 and 27.1 themselves were **not** run — no simulator for them is installed on this Mac — so those two rest on the compiler's availability checking.
+
+### 12.10 Known rough edges
 
 - The backpack is mostly hidden behind the body; it reads mainly through its straps and the corners above the shoulders.
 - Held items are drawn in front of the paw rather than gripped by it. A species-coloured "thumb" overlay is not possible while items stay species-agnostic.
