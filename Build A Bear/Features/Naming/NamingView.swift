@@ -8,6 +8,7 @@ struct NamingView: View {
     @Environment(AppRouter.self) private var router
     @Environment(FriendStore.self) private var store
     @Environment(\.catalog) private var catalog
+    @Environment(SoundPlayer.self) private var sound: SoundPlayer?
     @State private var name: String
     @FocusState private var isTyping: Bool
 
@@ -19,7 +20,9 @@ struct NamingView: View {
     var body: some View {
         AdaptiveSplit(primaryFraction: 0.58) { _ in
             ZStack(alignment: .top) {
-                PlushieStage(design: friend.design(in: catalog), nameTag: FriendStore.cleanName(name))
+                PlushieStage(design: friend.design(in: catalog), nameTag: FriendStore.cleanName(name)) {
+                    sound?.play(.giggle)
+                }
                     .animation(.spring(response: 0.3, dampingFraction: 0.7), value: name.isEmpty)
                 HStack(alignment: .top) {
                     BackButton()

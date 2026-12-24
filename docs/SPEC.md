@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | M0, M1 and M2 built (see §12). G1 approved 2026-12-24. Waiting at G2 (play-test the core loop) and G3 (art review of the full content). M3 and M4 not started. |
+| **Status** | M0–M3 built (see §12). G1 approved 2026-12-24. Waiting at G2 (play-test) and G3 (art review). M4 (accessibility pass, automated UI test, real-device run) not started. |
 | **Date** | 2026-12-24 |
 | **Working title** | Stuffie Studio (repo / Xcode target codename: `Build A Bear`) |
 | **Platform** | iPadOS 27.3+, iPad only, SwiftUI + SwiftData, fully offline |
@@ -930,13 +930,37 @@ Where the art departs from §3–§4, on purpose:
 - **Koala** has no tail (no `back` layer). **Panda** has a dark shoulder band. The **dino's** head crest hides under hats. Kitty, dino and fox tails are larger than the tail zone but stay inside the artboard.
 - Colours beyond the §4.6 palette are used where the subject needs them (denim, straw, sand, sea, watermelon, the space sky, outlines for the white animals).
 
-### 12.7 Known rough edges
+### 12.7 M3 status (2026-12-24)
+
+| Package | State | Where |
+|---|---|---|
+| WP-30 Fluff Station | Done | `Features/Fluff/`, `FluffLevel.level(forProgress:)` |
+| WP-31 Wish Charm | Done (tap to choose; **dragging a charm is not built**) | `Features/Charm/` |
+| WP-32 Friendship Card + photos | Done | `Features/Reveal/`, `Services/PhotoExporter.swift` |
+| WP-33 Sound | Done — but see the note on sound below | `Services/SoundPlayer.swift`, `Tools/audio/make_sounds.py`, `Resources/Sounds/` |
+| WP-34 Motion polish | Done: hop, wiggle and squish reactions, sparkles on putting something on, the floppy unstuffed pose, drag-to-pedestal, Reduce Motion variants. **Not built:** the custom 0.35 s slide between screens — the system push transition is used. | `Rendering/PlushieStage.swift`, `DesignSystem/Sparkles.swift` |
+| WP-35 Settings | Done | `Features/Settings/`, `Services/AppSettings.swift` |
+
+The creation flow is now Pick → Fluff → Wish → Dress → Name → Ta-da, with five stepping stones. 92 unit tests pass. Played through by hand on the iPad (A16) simulator: pumping fluff through the zones, choosing a charm, the friendship card, saving a picture (the saved file was opened and is a correct 2048 × 1536 image with the name tag), the three-second gear hold, the sound switch, the typed delete-all confirmation (cancelled, not run), the picture button on Visit, and dragging an animal from the shelf onto the pedestal.
+
+Things M3 settled:
+
+- **Sound has not been heard.** The nine effects are synthesized by `Tools/audio/make_sounds.py`; the tests prove every file exists, loads and plays without error, but nobody has listened to them. Listen before giving the game to the player, and adjust the script (or switch sound off in Settings) if any are unpleasant.
+- **Fluff is time-based:** holding the pump fills at 30% per second of real time and each press adds 10% at once, so three seconds of holding or ten taps fills it. "Next" appears from Soft upward.
+- **"Keep Going" always resumes in the Dressing Room.** A draft abandoned in the Fluff or Wish step keeps the default Cuddly fluff and no charm; nothing records which step a draft had reached.
+- **Photos** use add-only access; the usage text is the `INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription` build setting. If access is refused the button says so and nothing else happens.
+- **Sounds and settings are optional in the environment** (`@Environment(SoundPlayer.self) var sound: SoundPlayer?`), so a view still works in a preview or test that does not supply them.
+- **Keyframe closures run off the main actor.** Copy any `Theme` colour or static value into a local before a `keyframeAnimator` and use the local inside it.
+- **Home shows its cards side by side only when they fit;** with a draft there are three, sized to fit an 820-point-wide iPad in portrait.
+
+### 12.8 Known rough edges
 
 - The backpack is mostly hidden behind the body; it reads mainly through its straps and the corners above the shoulders.
 - Held items are drawn in front of the paw rather than gripped by it. A species-coloured "thumb" overlay is not possible while items stay species-agnostic.
 - The sundress hides the inner edge of each paw where the skirt flares.
 - The template UI test file (`Build A BearUITests`) is untouched; WP-41 replaces it.
 - In landscape the stage stops at the safe area, leaving a thin cream strip above and below the scene.
+- The Fluff Station's first meter zone (too flat to continue) has no picture, so it is not obvious why "Next" has not appeared yet until the fluff reaches Soft.
 - **Upright ears and the horn poke through the space helmet.** The bunny's ears and the unicorn's horn are drawn in front of all headwear, which is right for hats but wrong for a bubble helmet.
 - Weakest individual pieces, by their artists' own account: rain hat (reads as a bucket hat), umbrella (small), hoodie (reads a little like a poncho), sparkle and fuzzy slippers (vague on the tile), hero boots, snow boots, the fox's dark paws (read slightly as boots), and the dino in a hat (reads as a generic green friend).
 - In a tall window the beach umbrella is partly cropped and the castle's windows fall outside the view.

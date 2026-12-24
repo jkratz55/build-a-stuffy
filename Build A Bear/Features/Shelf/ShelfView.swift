@@ -6,6 +6,7 @@ import SwiftData
 struct ShelfView: View {
     @Environment(AppRouter.self) private var router
     @Environment(FriendStore.self) private var store
+    @Environment(SoundPlayer.self) private var sound: SoundPlayer?
 
     @Query(filter: #Predicate<SavedFriend> { !$0.isDraft }, sort: \SavedFriend.createdAt, order: .reverse)
     private var friends: [SavedFriend]
@@ -38,8 +39,14 @@ struct ShelfView: View {
                                                 friend: friend,
                                                 index: rowIndex * columns + column,
                                                 isHighlighted: router.highlightedFriendID == friend.id,
-                                                open: { router.show(.visit(friend.id)) },
-                                                toggleHeart: { store.toggleFavorite(friend) }
+                                                open: {
+                                                    sound?.play(.tap)
+                                                    router.show(.visit(friend.id))
+                                                },
+                                                toggleHeart: {
+                                                    sound?.play(friend.isFavorite ? .unequip : .equip)
+                                                    store.toggleFavorite(friend)
+                                                }
                                             )
                                             .frame(maxWidth: .infinity)
                                         }

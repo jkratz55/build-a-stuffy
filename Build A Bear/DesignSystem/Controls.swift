@@ -16,8 +16,13 @@ struct BigButton: View {
     var tint: Color = Theme.bubblegum
     let action: () -> Void
 
+    @Environment(SoundPlayer.self) private var sound: SoundPlayer?
+
     var body: some View {
-        Button(action: action) {
+        Button {
+            sound?.play(.tap)
+            action()
+        } label: {
             HStack(spacing: 14) {
                 Image(systemName: systemImage)
                     .font(.system(size: 32, weight: .heavy))
@@ -46,9 +51,13 @@ struct RoundIconButton: View {
     let action: () -> Void
 
     @Environment(\.isEnabled) private var isEnabled
+    @Environment(SoundPlayer.self) private var sound: SoundPlayer?
 
     var body: some View {
-        Button(action: action) {
+        Button {
+            sound?.play(.tap)
+            action()
+        } label: {
             Image(systemName: systemImage)
                 .font(.system(size: size * 0.42, weight: .heavy))
                 .foregroundStyle(Theme.cocoa)
@@ -97,11 +106,13 @@ struct NameTag: View {
 /// The row of picture "stepping stones" that shows where she is while making a friend.
 struct StepStones: View {
     enum Step: Int, CaseIterable {
-        case pick, dress, name
+        case pick, fluff, wish, dress, name
 
         var systemImage: String {
             switch self {
             case .pick: "hand.point.up.left.fill"
+            case .fluff: "cloud.fill"
+            case .wish: "star.fill"
             case .dress: "tshirt.fill"
             case .name: "tag.fill"
             }
@@ -110,6 +121,8 @@ struct StepStones: View {
         var label: LocalizedStringKey {
             switch self {
             case .pick: "Pick"
+            case .fluff: "Fluff"
+            case .wish: "Wish"
             case .dress: "Dress"
             case .name: "Name"
             }
@@ -119,14 +132,14 @@ struct StepStones: View {
     let current: Step
 
     var body: some View {
-        HStack(spacing: 10) {
+        HStack(spacing: 8) {
             ForEach(Step.allCases, id: \.self) { step in
                 let isCurrent = step == current
                 let isDone = step.rawValue < current.rawValue
                 Image(systemName: isDone ? "checkmark" : step.systemImage)
-                    .font(.system(size: isCurrent ? 24 : 18, weight: .heavy))
+                    .font(.system(size: isCurrent ? 22 : 15, weight: .heavy))
                     .foregroundStyle(Theme.cocoa.opacity(isCurrent || isDone ? 1 : 0.45))
-                    .frame(width: isCurrent ? 56 : 42, height: isCurrent ? 56 : 42)
+                    .frame(width: isCurrent ? 54 : 36, height: isCurrent ? 54 : 36)
                     .background(isCurrent ? Theme.sunshine : (isDone ? Theme.mint : Theme.cream), in: .circle)
                     .overlay(Circle().strokeBorder(.white, lineWidth: 4))
             }

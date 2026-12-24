@@ -34,7 +34,7 @@ struct HomeView: View {
 
                 // Side by side when there is room, stacked when there is not.
                 ViewThatFits {
-                    HStack(spacing: 28) { cards }
+                    HStack(spacing: 16) { cards }
                     VStack(spacing: 18) { cards }
                 }
 
@@ -45,6 +45,10 @@ struct HomeView: View {
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         // As a background the oversized fill image cannot stretch the layout.
         .background { backdrop }
+        .overlay(alignment: .topTrailing) {
+            ParentGateButton { router.show(.settings) }
+                .padding(16)
+        }
         #if DEBUG
         .overlay(alignment: .bottomTrailing) {
             RoundIconButton(systemImage: "square.grid.3x3.fill", label: "Contact sheet", tint: Theme.lavender, size: 56) {
@@ -157,7 +161,7 @@ private struct HomeCard<Picture: View>: View {
                     .minimumScaleFactor(0.6)
             }
             .padding(18)
-            .frame(width: 250, height: 270)
+            .frame(width: 236, height: 270)
             .background(tint, in: .rect(cornerRadius: 44))
             .overlay(RoundedRectangle(cornerRadius: 44).strokeBorder(.white, lineWidth: 6))
             .shadow(color: Theme.cocoa.opacity(0.25), radius: 8, y: 5)

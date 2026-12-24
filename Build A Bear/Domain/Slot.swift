@@ -124,6 +124,21 @@ nonisolated enum WardrobeCategory: String, CaseIterable, Hashable, Sendable {
 nonisolated enum FluffLevel: String, Codable, CaseIterable, Sendable {
     case soft, cuddly, firm
 
+    /// Pump progress (0–1) at which each zone of the Fluff Station begins.
+    static let softThreshold = 1.0 / 3.0
+    static let cuddlyThreshold = 2.0 / 3.0
+    static let firmThreshold = 0.92
+
+    /// The zone the pump meter is in, or nil while there is too little fluff to continue.
+    static func level(forProgress progress: Double) -> FluffLevel? {
+        switch progress {
+        case ..<softThreshold: nil
+        case ..<cuddlyThreshold: .soft
+        case ..<firmThreshold: .cuddly
+        default: .firm
+        }
+    }
+
     /// Multiplier on the tap-squish animation. See docs/SPEC.md §4.7.
     var squishAmplitude: Double {
         switch self {

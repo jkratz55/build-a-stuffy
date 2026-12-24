@@ -5,8 +5,10 @@ import SwiftUI
 struct DressingRoomView: View {
     @Environment(AppRouter.self) private var router
     @Environment(\.catalog) private var catalog
+    @Environment(SoundPlayer.self) private var sound: SoundPlayer?
     @State private var session: WorkshopSession
     @State private var category: WardrobeCategory
+    @State private var sparkle = 0
 
     init(friend: SavedFriend, store: FriendStore, catalog: Catalog) {
         _session = State(initialValue: WorkshopSession(friend: friend, store: store, catalog: catalog))
@@ -38,7 +40,9 @@ struct DressingRoomView: View {
 
     private var stage: some View {
         ZStack {
-            PlushieStage(design: session.design)
+            PlushieStage(design: session.design, sparkle: sparkle) {
+                sound?.play(.giggle)
+            }
 
             VStack {
                 HStack(alignment: .top) {
@@ -99,6 +103,7 @@ struct DressingRoomView: View {
             stack {
                 ForEach(Self.categories(in: catalog), id: \.self) { tab in
                     Button {
+                        sound?.play(.tap)
                         category = tab
                     } label: {
                         tabIcon(tab)
@@ -185,9 +190,22 @@ struct DressingRoomView: View {
 
     // MARK: Actions
 
-    /// Runs a look change inside the pop animation from docs/SPEC.md §4.7.
+    /// Runs a look change inside the pop animation from docs/SPEC.md §4.7, with the sound
+    /// and sparkles that go with it.
     private func change(_ body: () -> Void) {
+        let before = session.design
         withAnimation(.spring(response: 0.35, dampingFraction: 0.62), body)
+        let after = session.design
+        guard after != before else { return }
+        let putSomethingOn = after.equipped.contains { before.equipped[$0.key] != $0.value }
+        if putSomethingOn {
+            sparkle += 1
+            sound?.play(.equip)
+        } else if after.equipped != before.equipped {
+            sound?.play(.unequip)
+        } else {
+            sound?.play(.tap)   // only the place changed
+        }
     }
 
     private func done() {

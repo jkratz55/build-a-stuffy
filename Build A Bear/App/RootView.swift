@@ -25,6 +25,10 @@ struct RootView: View {
         switch route {
         case .chooser:
             ChooserView()
+        case .fluff(let id):
+            withFriend(id) { FluffStationView(friend: $0) }
+        case .charm(let id):
+            withFriend(id) { WishCharmView(friend: $0) }
         case .dressing(let id):
             withFriend(id) { DressingRoomView(friend: $0, store: store, catalog: catalog) }
         case .naming(let id):
@@ -35,6 +39,8 @@ struct RootView: View {
             ShelfView()
         case .visit(let id):
             withFriend(id) { VisitView(friend: $0) }
+        case .settings:
+            SettingsView()
         }
     }
 
@@ -69,9 +75,12 @@ enum DebugScreen: String, Identifiable {
 /// Everything a preview needs: the real catalog, an empty in-memory store and a router.
 extension View {
     func previewEnvironment(store: FriendStore = FriendStore(inMemory: true)) -> some View {
-        self
+        let settings = AppSettings(defaults: UserDefaults(suiteName: "preview") ?? .standard)
+        return self
             .environment(\.catalog, CatalogLoader.loadBundled())
             .environment(store)
+            .environment(settings)
+            .environment(SoundPlayer(settings: settings))
             .environment(AppRouter())
             .modelContainer(store.container)
     }

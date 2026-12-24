@@ -14,6 +14,7 @@ nonisolated struct Catalog: Sendable {
     private let itemsByID: [String: WardrobeItem]
     private let outfitsByID: [String: Outfit]
     private let placesByID: [String: Place]
+    private let charmsByID: [String: Charm]
     private let itemsBySlot: [Slot: [WardrobeItem]]
 
     /// Entities are sorted by `sortOrder`, then ID. IDs are assumed unique — run content
@@ -37,6 +38,7 @@ nonisolated struct Catalog: Sendable {
         itemsByID = Dictionary(self.items.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         outfitsByID = Dictionary(self.outfits.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         placesByID = Dictionary(self.places.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+        charmsByID = Dictionary(self.charms.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         itemsBySlot = Dictionary(grouping: self.items, by: \.slot)
     }
 
@@ -46,6 +48,7 @@ nonisolated struct Catalog: Sendable {
     func item(_ id: String) -> WardrobeItem? { itemsByID[id] }
     func outfit(_ id: String) -> Outfit? { outfitsByID[id] }
     func place(_ id: String) -> Place? { placesByID[id] }
+    func charm(_ id: String) -> Charm? { charmsByID[id] }
 
     /// Items for a slot, in display order.
     func items(in slot: Slot) -> [WardrobeItem] {

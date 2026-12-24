@@ -7,6 +7,8 @@ struct StuffieStudioApp: App {
     private let catalog = CatalogLoader.loadBundled()
     @State private var store: FriendStore
     @State private var router = AppRouter()
+    @State private var settings: AppSettings
+    @State private var sound: SoundPlayer
     @Environment(\.scenePhase) private var scenePhase
 
     init() {
@@ -14,6 +16,9 @@ struct StuffieStudioApp: App {
         let store = FriendStore(inMemory: ProcessInfo.processInfo.arguments.contains("-uiTesting"))
         store.purgeStaleDrafts()
         _store = State(initialValue: store)
+        let settings = AppSettings()
+        _settings = State(initialValue: settings)
+        _sound = State(initialValue: SoundPlayer(settings: settings))
     }
 
     var body: some Scene {
@@ -22,6 +27,8 @@ struct StuffieStudioApp: App {
                 .environment(\.catalog, catalog)
                 .environment(store)
                 .environment(router)
+                .environment(settings)
+                .environment(sound)
                 .modelContainer(store.container)
                 .preferredColorScheme(.light)
         }

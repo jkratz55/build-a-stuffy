@@ -8,6 +8,7 @@ struct VisitView: View {
     @Environment(AppRouter.self) private var router
     @Environment(FriendStore.self) private var store
     @Environment(\.catalog) private var catalog
+    @Environment(SoundPlayer.self) private var sound: SoundPlayer?
     @State private var isSayingGoodbye = false
 
     var body: some View {
@@ -22,7 +23,9 @@ struct VisitView: View {
     private var content: some View {
         VStack(spacing: 0) {
             ZStack(alignment: .top) {
-                PlushieStage(design: friend.design(in: catalog), nameTag: friend.name)
+                PlushieStage(design: friend.design(in: catalog), nameTag: friend.name, isPlayful: true) {
+                    sound?.play(.giggle)
+                }
                 HStack(alignment: .top) {
                     BackButton()
                     Spacer()
@@ -85,6 +88,9 @@ struct VisitView: View {
             router.show(.naming(friend.id))
         }
         .accessibilityIdentifier("visit.rename")
+
+        TakePictureButton(friend: friend, isCompact: true)
+            .accessibilityIdentifier("visit.picture")
 
         RoundIconButton(systemImage: "hand.wave.fill", label: "Say Goodbye", tint: Theme.peach) {
             isSayingGoodbye = true

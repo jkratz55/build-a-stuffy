@@ -6,8 +6,10 @@ struct ChooserView: View {
     @Environment(AppRouter.self) private var router
     @Environment(FriendStore.self) private var store
     @Environment(\.catalog) private var catalog
+    @Environment(SoundPlayer.self) private var sound: SoundPlayer?
 
     @State private var selectedID: String?
+    @State private var isDropTargeted = false
     @State private var attention = 0
 
     private let shelfRows = 2
@@ -42,9 +44,18 @@ struct ChooserView: View {
                     design: PlushieDesign(animalID: selected.id),
                     nameTag: selected.name,
                     attention: attention
-                )
+                ) {
+                    sound?.play(.giggle)
+                }
             } else {
                 Theme.peach
+            }
+            if isDropTargeted {
+                // Shows where a dragged friend will land.
+                RoundedRectangle(cornerRadius: 36)
+                    .strokeBorder(Theme.sunshine, style: StrokeStyle(lineWidth: 8, dash: [18, 12]))
+                    .padding(12)
+                    .allowsHitTesting(false)
             }
             HStack(alignment: .top) {
                 BackButton()
@@ -56,6 +67,12 @@ struct ChooserView: View {
             }
             .padding(16)
         }
+        // A friend can also be picked up from the shelf and dropped on the pedestal.
+        .dropDestination(for: String.self) { animalIDs, _ in
+            guard let id = animalIDs.first, catalog.animal(id) != nil else { return false }
+            select(id)
+            return true
+        } isTargeted: { isDropTargeted = $0 }
     }
 
     /// Two wooden shelves that scroll sideways together.
@@ -84,10 +101,7 @@ struct ChooserView: View {
     private func seat(for animal: Animal) -> some View {
         let isSelected = animal.id == selected?.id
         return Button {
-            withAnimation(.spring(response: 0.4, dampingFraction: 0.65)) {
-                selectedID = animal.id
-            }
-            attention += 1
+            select(animal.id)
         } label: {
             VStack(spacing: 0) {
                 Spacer(minLength: 0)
@@ -110,15 +124,26 @@ struct ChooserView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(SquishButtonStyle())
+        .draggable(animal.id) {
+            AnimalThumbnail(animal: animal, width: 128)
+        }
         .accessibilityIdentifier("chooser.animal.\(animal.id)")
         .accessibilityLabel(animal.name)
         .accessibilityAddTraits(isSelected ? .isSelected : [])
     }
 
+    private func select(_ animalID: String) {
+        withAnimation(.spring(response: 0.4, dampingFraction: 0.65)) {
+            selectedID = animalID
+        }
+        attention += 1
+        sound?.play(.pop)
+    }
+
     private func pick() {
         guard let selected else { return }
         let friend = store.createDraft(animalID: selected.id)
-        router.show(.dressing(friend.id))
+        router.show(.fluff(friend.id))
     }
 }
 
