@@ -26,8 +26,10 @@ struct BigButton: View {
             HStack(spacing: 14) {
                 Image(systemName: systemImage)
                     .font(.system(size: 32, weight: .heavy))
+                    // Decoration: a tick symbol must not make the button read as "selected".
+                    .accessibilityHidden(true)
                 Text(title)
-                    .font(Theme.font(30))
+                    .themeFont(30)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
             }
@@ -60,6 +62,7 @@ struct RoundIconButton: View {
         } label: {
             Image(systemName: systemImage)
                 .font(.system(size: size * 0.42, weight: .heavy))
+                .accessibilityHidden(true)
                 .foregroundStyle(Theme.cocoa)
                 .frame(width: size, height: size)
                 .background(tint, in: .circle)
@@ -91,7 +94,7 @@ struct NameTag: View {
 
     var body: some View {
         Text(name)
-            .font(Theme.font(size))
+            .themeFont(size)
             .foregroundStyle(Theme.cocoa)
             .lineLimit(1)
             .minimumScaleFactor(0.5)
@@ -206,7 +209,7 @@ struct HoldToConfirmButton: View {
             Image(systemName: systemImage)
                 .font(.system(size: 26, weight: .heavy))
             Text(title)
-                .font(Theme.font(24))
+                .themeFont(24)
         }
         .foregroundStyle(Theme.cocoa)
         .padding(.horizontal, 28)

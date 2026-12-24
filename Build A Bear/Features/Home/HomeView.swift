@@ -20,7 +20,7 @@ struct HomeView: View {
         ZStack {
             VStack(spacing: 24) {
                 Text("Stuffie Studio")
-                    .font(Theme.font(64))
+                    .themeFont(64)
                     .foregroundStyle(Theme.cocoa)
                     .lineLimit(1)
                     .minimumScaleFactor(0.5)
@@ -114,12 +114,15 @@ struct HomeView: View {
                 }
             }
             .overlay(alignment: .bottomTrailing) {
+                // A capsule, so a big count or big text never gets clipped.
                 Text("\(friends.count)")
-                    .font(Theme.font(26))
+                    .themeFont(26)
                     .foregroundStyle(Theme.cocoa)
+                    .padding(.horizontal, 12)
                     .frame(minWidth: 48, minHeight: 48)
-                    .background(Theme.cream, in: .circle)
-                    .overlay(Circle().strokeBorder(.white, lineWidth: 4))
+                    .background(Theme.cream, in: .capsule)
+                    .overlay(Capsule().strokeBorder(.white, lineWidth: 4))
+                    .fixedSize()
                     .offset(x: 16, y: 10)
                     .accessibilityHidden(true)
             }
@@ -155,7 +158,7 @@ private struct HomeCard<Picture: View>: View {
                 picture()
                     .frame(height: 180)
                 Text(title)
-                    .font(Theme.font(30))
+                    .themeFont(30)
                     .foregroundStyle(Theme.cocoa)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)

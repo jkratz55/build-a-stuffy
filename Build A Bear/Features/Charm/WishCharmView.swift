@@ -52,7 +52,7 @@ struct WishCharmView: View {
         VStack(spacing: 20) {
             Spacer(minLength: 0)
             Text("Make a wish!")
-                .font(Theme.font(34))
+                .themeFont(34)
                 .foregroundStyle(Theme.cocoa)
 
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 16), count: 3), spacing: 16) {
@@ -133,7 +133,7 @@ private struct CharmDrop: View {
     let asset: String?
     let trigger: Int
 
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.motionReduced) private var reduceMotion
 
     private struct Pose {
         var opacity = 0.0

@@ -17,10 +17,38 @@ final class FriendStore {
     @ObservationIgnored private let logger = Logger(subsystem: "StuffieStudio", category: "FriendStore")
     private var context: ModelContext { container.mainContext }
 
-    /// - Parameter inMemory: keep nothing on disk; for tests, previews and UI testing.
-    init(inMemory: Bool = false) {
+    /// Where friends are kept.
+    enum Storage {
+        /// The app's normal store.
+        case standard
+        /// Nothing on disk; for unit tests and previews.
+        case inMemory
+        /// A store at a specific file, so UI tests can relaunch the app and find their data.
+        case file(URL)
+    }
+
+    /// - Parameter inMemory: keep nothing on disk; for tests and previews.
+    convenience init(inMemory: Bool = false) {
+        self.init(storage: inMemory ? .inMemory : .standard)
+    }
+
+    init(storage: Storage) {
         let schema = Schema([SavedFriend.self])
-        if !inMemory, let onDisk = try? ModelContainer(for: schema, configurations: ModelConfiguration(schema: schema)) {
+        let inMemory: Bool
+        let configuration: ModelConfiguration?
+        switch storage {
+        case .standard:
+            inMemory = false
+            configuration = ModelConfiguration(schema: schema)
+        case .inMemory:
+            inMemory = true
+            configuration = nil
+        case .file(let url):
+            inMemory = false
+            try? FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
+            configuration = ModelConfiguration(schema: schema, url: url)
+        }
+        if let configuration, let onDisk = try? ModelContainer(for: schema, configurations: configuration) {
             container = onDisk
             isTemporary = false
             return

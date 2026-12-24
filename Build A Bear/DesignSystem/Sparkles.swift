@@ -7,7 +7,7 @@ struct SparkleBurst: View {
     var count = 8
     var duration: Double = 0.7
 
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.motionReduced) private var reduceMotion
     @State private var start: Date?
     @State private var sparkles: [Sparkle] = []
 
@@ -88,7 +88,7 @@ struct FluffPuffs: View {
     let isActive: Bool
     var count = 9
 
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.motionReduced) private var reduceMotion
 
     var body: some View {
         TimelineView(.animation(paused: !isActive)) { timeline in

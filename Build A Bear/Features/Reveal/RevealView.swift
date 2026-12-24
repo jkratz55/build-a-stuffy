@@ -15,7 +15,7 @@ struct RevealView: View {
     var body: some View {
         AdaptiveSplit(primaryFraction: 0.56) { _ in
             ZStack(alignment: .topLeading) {
-                PlushieStage(design: friend.design(in: catalog), nameTag: friend.name, attention: attention, isPlayful: true) {
+                PlushieStage(design: friend.design(in: catalog), nameTag: friend.name, friendName: friend.name, attention: attention, isPlayful: true) {
                     sound?.play(.giggle)
                 }
                 Confetti()
@@ -74,12 +74,12 @@ struct FriendshipCard: View {
 
         VStack(spacing: 12) {
             Text("Friendship Card")
-                .font(Theme.font(16))
+                .themeFont(16)
                 .textCase(.uppercase)
                 .kerning(1.5)
                 .foregroundStyle(Theme.berry)
             Text(name)
-                .font(Theme.font(34))
+                .themeFont(34)
                 .foregroundStyle(Theme.cocoa)
                 .lineLimit(1)
                 .minimumScaleFactor(0.5)
@@ -135,10 +135,10 @@ struct FriendshipCard: View {
                 .background(Theme.peach, in: .rect(cornerRadius: 12))
             VStack(alignment: .leading, spacing: 1) {
                 Text(caption)
-                    .font(Theme.font(13, weight: .semibold))
+                    .themeFont(13, weight: .semibold)
                     .foregroundStyle(Theme.cocoa.opacity(0.65))
                 value
-                    .font(Theme.font(18))
+                    .themeFont(18)
                     .foregroundStyle(Theme.cocoa)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)

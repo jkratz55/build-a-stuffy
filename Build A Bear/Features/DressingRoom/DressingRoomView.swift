@@ -40,7 +40,7 @@ struct DressingRoomView: View {
 
     private var stage: some View {
         ZStack {
-            PlushieStage(design: session.design, sparkle: sparkle) {
+            PlushieStage(design: session.design, friendName: session.friend.name, sparkle: sparkle) {
                 sound?.play(.giggle)
             }
 

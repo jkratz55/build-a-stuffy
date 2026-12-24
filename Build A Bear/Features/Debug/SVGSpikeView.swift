@@ -9,7 +9,7 @@ struct SVGSpikeView: View {
         ScrollView {
             VStack(spacing: 24) {
                 Text("SVG subset spike")
-                    .font(Theme.font(28))
+                    .themeFont(28)
                     .foregroundStyle(Theme.cocoa)
                 ForEach([120.0, 400.0, 860.0], id: \.self) { width in
                     Image("spike-svg-subset")

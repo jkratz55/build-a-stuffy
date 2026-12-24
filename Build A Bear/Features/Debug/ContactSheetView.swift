@@ -81,14 +81,14 @@ struct ContactSheetView: View {
     private var header: some View {
         HStack {
             Text("Contact sheet")
-                .font(Theme.font(34))
+                .themeFont(34)
                 .foregroundStyle(Theme.cocoa)
             Spacer()
             Text("\(catalog.animals.count) animals · \(catalog.items.count) items · \(catalog.outfits.count) outfits · \(catalog.places.count) places")
-                .font(Theme.font(16, weight: .semibold))
+                .themeFont(16, weight: .semibold)
                 .foregroundStyle(Theme.cocoa.opacity(0.7))
             Button("Close") { dismiss() }
-                .font(Theme.font(18))
+                .themeFont(18)
                 .buttonStyle(.borderedProminent)
                 .tint(Theme.berry)
         }
@@ -105,7 +105,7 @@ struct ContactSheetView: View {
     private func section(_ title: String, minimum: CGFloat = 200, @ViewBuilder content: () -> some View) -> some View {
         VStack(alignment: .leading, spacing: 12) {
             Text(title)
-                .font(Theme.font(22))
+                .themeFont(22)
                 .foregroundStyle(Theme.cocoa)
             LazyVGrid(columns: [GridItem(.adaptive(minimum: minimum), spacing: 12, alignment: .top)], alignment: .leading, spacing: 16) {
                 content()
@@ -132,7 +132,7 @@ struct ContactSheetView: View {
 
     private func caption(_ text: String) -> some View {
         Text(text)
-            .font(Theme.font(13, weight: .semibold))
+            .themeFont(13, weight: .semibold)
             .foregroundStyle(Theme.cocoa.opacity(0.8))
             .lineLimit(1)
             .minimumScaleFactor(0.7)

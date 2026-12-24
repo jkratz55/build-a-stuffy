@@ -79,7 +79,7 @@ struct ShelfView: View {
             BackButton()
             Spacer()
             Text("My Friends")
-                .font(Theme.font(40))
+                .themeFont(40)
                 .foregroundStyle(Theme.cocoa)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
@@ -133,7 +133,7 @@ private struct FriendCard: View {
     let open: () -> Void
     let toggleHeart: () -> Void
 
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.motionReduced) private var reduceMotion
 
     var body: some View {
         VStack(spacing: 0) {

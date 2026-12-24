@@ -102,7 +102,7 @@ struct TakePictureButton: View {
             Image(systemName: saved ? "checkmark.circle.fill" : "exclamationmark.triangle.fill")
                 .font(.system(size: 24, weight: .heavy))
             Text(Self.message(for: outcome))
-                .font(Theme.font(18))
+                .themeFont(18)
         }
         .foregroundStyle(Theme.cocoa)
         .padding(.horizontal, 16)

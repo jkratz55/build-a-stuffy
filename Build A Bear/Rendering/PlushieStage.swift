@@ -6,6 +6,9 @@ struct PlushieStage: View {
     let design: PlushieDesign
     /// Shown on a tag at the foot of the pedestal when not nil.
     var nameTag: String?
+    /// The friend's own name, spoken as part of its description ("Biscuit the Honey Bear").
+    /// Leave nil when the tag shows something else, such as the kind of animal.
+    var friendName: String?
     /// Change this value to make the friend hop and wiggle, e.g. when it is chosen.
     var attention = 0
     /// Change this value to throw sparkles around the friend, e.g. when something is put on.
@@ -20,7 +23,7 @@ struct PlushieStage: View {
     var onTap: () -> Void = {}
 
     @Environment(\.catalog) private var catalog
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.motionReduced) private var reduceMotion
     @State private var isBreathingIn = false
     @State private var move = Move.squish(1)
     @State private var moveCount = 0
@@ -72,7 +75,7 @@ struct PlushieStage: View {
                     // Centre the pedestal's top face on the ground line.
                     .padding(.bottom, bottomMargin + groundInset - plushWidth * 0.138)
 
-                PlushieView(design: design)
+                PlushieView(design: design, friendName: friendName)
                     .overlay {
                         if let tummyOverlay {
                             tummyOverlay
@@ -120,13 +123,14 @@ struct PlushieStage: View {
                     }
                     .padding(.bottom, bottomMargin)
                     .contentShape(Rectangle())
-                    .onTapGesture {
-                        play(isPlayful ? randomReaction() : .squish(design.fluff.squishAmplitude))
-                        onTap()
-                    }
+                    .onTapGesture(perform: react)
+                    .accessibilityHint(Text("Double tap to play"))
+                    .accessibilityAction(.default, react)
 
                 if let nameTag, !nameTag.isEmpty {
                     NameTag(name: nameTag, size: max(18, min(30, plushWidth * 0.075)))
+                        // Already spoken as part of the friend's description.
+                        .accessibilityHidden(friendName != nil)
                         .padding(.bottom, max(4, bottomMargin - plushWidth * 0.085))
                         .transition(.scale.combined(with: .opacity))
                 }
@@ -142,6 +146,11 @@ struct PlushieStage: View {
                 isBreathingIn = true
             }
         }
+    }
+
+    private func react() {
+        play(isPlayful ? randomReaction() : .squish(design.fluff.squishAmplitude))
+        onTap()
     }
 
     private func play(_ newMove: Move) {

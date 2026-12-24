@@ -7,8 +7,10 @@ import SwiftUI
 /// more than drawing them all in the same 2:3 frame in band order.
 struct PlushieView: View {
     let design: PlushieDesign
+    /// The friend's own name, when it has one, for the spoken description.
+    var friendName: String?
     @Environment(\.catalog) private var catalog
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.motionReduced) private var reduceMotion
 
     var body: some View {
         let layers = LayerResolver.layers(for: design, catalog: catalog)
@@ -25,6 +27,7 @@ struct PlushieView: View {
         .aspectRatio(Artboard.aspectRatio, contentMode: .fit)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(accessibilityDescription)
+        .accessibilityIdentifier("plush")
     }
 
     /// Clothes pop in and shrink away; the animal itself only ever cross-fades.
@@ -37,7 +40,10 @@ struct PlushieView: View {
     }
 
     private var accessibilityDescription: String {
-        let animal = catalog.animal(design.animalID)?.name ?? String(localized: "Friend")
+        let kind = catalog.animal(design.animalID)?.name ?? String(localized: "Friend")
+        let name = friendName?.trimmingCharacters(in: .whitespaces) ?? ""
+        // "Biscuit the Honey Bear" once the friend has a name.
+        let animal = name.isEmpty ? kind : String(localized: "\(name) the \(kind)")
         let worn = Slot.allCases
             .compactMap { design.itemID(in: $0) }
             .compactMap { catalog.item($0)?.name }

@@ -165,22 +165,34 @@ private struct FluffMeter: View {
             }
             .frame(height: 44)
 
-            // A picture and a word under each zone.
+            // A picture and a word under each zone. Firm is a narrow zone at the very end,
+            // so its label hugs the right edge instead of being centred on it; that keeps
+            // it clear of "Cuddly" even at the largest text size.
             GeometryReader { geometry in
                 ForEach(zones, id: \.level) { zone in
+                    let isLast = zone.level == zones.last?.level
                     VStack(spacing: 2) {
                         Image(systemName: zone.level.systemImage)
                             .font(.system(size: 24, weight: .heavy))
                         Text(zone.level.title)
-                            .font(Theme.font(16))
+                            .themeFont(16)
+                            .lineLimit(1)
+                            .fixedSize()
                     }
                     .foregroundStyle(Theme.cocoa.opacity(current == zone.level ? 1 : 0.4))
-                    .scaleEffect(current == zone.level ? 1.2 : 1)
+                    .scaleEffect(current == zone.level ? 1.15 : 1, anchor: isLast ? .trailing : .center)
                     .animation(.spring(response: 0.3, dampingFraction: 0.6), value: current)
-                    .position(x: geometry.size.width * (zone.start + zone.end) / 2, y: 26)
+                    .frame(
+                        width: isLast ? geometry.size.width : nil,
+                        alignment: .trailing
+                    )
+                    .position(
+                        x: isLast ? geometry.size.width / 2 : geometry.size.width * (zone.start + zone.end) / 2 - 14,
+                        y: 30
+                    )
                 }
             }
-            .frame(height: 56)
+            .frame(height: 64)
         }
         .accessibilityHidden(true)
     }

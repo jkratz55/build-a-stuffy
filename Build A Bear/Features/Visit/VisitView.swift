@@ -23,7 +23,7 @@ struct VisitView: View {
     private var content: some View {
         VStack(spacing: 0) {
             ZStack(alignment: .top) {
-                PlushieStage(design: friend.design(in: catalog), nameTag: friend.name, isPlayful: true) {
+                PlushieStage(design: friend.design(in: catalog), nameTag: friend.name, friendName: friend.name, isPlayful: true) {
                     sound?.play(.giggle)
                 }
                 HStack(alignment: .top) {
@@ -112,7 +112,7 @@ struct VisitView: View {
                     .foregroundStyle(Theme.berry)
                     .accessibilityHidden(true)
                 Text("Say goodbye to \(friend.name)?")
-                    .font(Theme.font(30))
+                    .themeFont(30)
                     .foregroundStyle(Theme.cocoa)
                     .multilineTextAlignment(.center)
                 BigButton(title: "Keep", systemImage: "heart.fill", tint: Theme.mint) {

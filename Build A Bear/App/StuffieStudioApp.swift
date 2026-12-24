@@ -11,10 +11,29 @@ struct StuffieStudioApp: App {
     @State private var sound: SoundPlayer
     @Environment(\.scenePhase) private var scenePhase
 
+    private let isUITesting: Bool
+
     init() {
-        // UI tests start from an empty, throw-away store.
-        let store = FriendStore(inMemory: ProcessInfo.processInfo.arguments.contains("-uiTesting"))
+        let arguments = ProcessInfo.processInfo.arguments
+        isUITesting = arguments.contains("-uiTesting")
+
+        let store: FriendStore
+        if isUITesting {
+            // UI tests use their own store file so they never touch real friends. Passing
+            // `-resetStore` as well starts it empty; leaving it out keeps what the last
+            // launch saved, which lets a test check that friends survive a relaunch.
+            let folder = FileManager.default.temporaryDirectory.appendingPathComponent("ui-testing-store")
+            if arguments.contains("-resetStore") {
+                try? FileManager.default.removeItem(at: folder)
+            }
+            store = FriendStore(storage: .file(folder.appendingPathComponent("friends.store")))
+        } else {
+            store = FriendStore()
+        }
         store.purgeStaleDrafts()
+        #if DEBUG
+        DebugSeeder.seedIfRequested(store: store, catalog: catalog)
+        #endif
         _store = State(initialValue: store)
         let settings = AppSettings()
         _settings = State(initialValue: settings)
@@ -29,6 +48,7 @@ struct StuffieStudioApp: App {
                 .environment(router)
                 .environment(settings)
                 .environment(sound)
+                .environment(\.isUITesting, isUITesting)
                 .modelContainer(store.container)
                 .preferredColorScheme(.light)
         }

@@ -22,7 +22,7 @@ struct SettingsView: View {
                 BackButton()
                 Spacer()
                 Text("For Grown-Ups")
-                    .font(Theme.font(36))
+                    .themeFont(36)
                     .foregroundStyle(Theme.cocoa)
                 Spacer()
                 Color.clear.frame(width: 76, height: 76)
@@ -58,7 +58,7 @@ struct SettingsView: View {
                             isConfirmingDelete = true
                         } label: {
                             Text("Delete all \(everyone.filter { !$0.isDraft }.count) friends")
-                                .font(Theme.font(18))
+                                .themeFont(18)
                                 .padding(.horizontal, 18)
                                 .frame(minHeight: 48)
                         }
@@ -100,13 +100,13 @@ struct SettingsView: View {
     ) -> some View {
         VStack(alignment: .leading, spacing: 10) {
             Label {
-                Text(title).font(Theme.font(22))
+                Text(title).themeFont(22)
             } icon: {
                 Image(systemName: icon).font(.system(size: 20, weight: .heavy))
             }
             .foregroundStyle(Theme.cocoa)
             content()
-                .font(Theme.font(17, weight: .medium))
+                .themeFont(17, weight: .medium)
                 .foregroundStyle(Theme.cocoa.opacity(0.85))
         }
         .padding(20)

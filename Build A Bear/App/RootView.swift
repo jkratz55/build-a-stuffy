@@ -7,6 +7,8 @@ struct RootView: View {
     @Environment(AppRouter.self) private var router
     @Environment(FriendStore.self) private var store
     @Environment(\.catalog) private var catalog
+    @Environment(\.accessibilityReduceMotion) private var systemReduceMotion
+    @Environment(\.isUITesting) private var isUITesting
 
     var body: some View {
         @Bindable var router = router
@@ -18,6 +20,8 @@ struct RootView: View {
                         .toolbar(.hidden, for: .navigationBar)
                 }
         }
+        .environment(\.motionReduced, systemReduceMotion || isUITesting)
+        .dynamicTypeSize(...Theme.largestTextSize)
     }
 
     @ViewBuilder

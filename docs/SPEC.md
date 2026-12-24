@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | M0–M3 built (see §12). G1 approved 2026-12-24. Waiting at G2 (play-test) and G3 (art review). M4 (accessibility pass, automated UI test, real-device run) not started. |
+| **Status** | M0–M3 built, and M4 done as far as it can be on a simulator (see §12). G1 approved 2026-12-24. Still open: G2 (play-test), G3 (art review), listening to the sounds, and the run on a real iPad (§7.4, G4). |
 | **Date** | 2026-12-24 |
 | **Working title** | Stuffie Studio (repo / Xcode target codename: `Build A Bear`) |
 | **Platform** | iPadOS 27.3+, iPad only, SwiftUI + SwiftData, fully offline |
@@ -953,7 +953,32 @@ Things M3 settled:
 - **Keyframe closures run off the main actor.** Copy any `Theme` colour or static value into a local before a `keyframeAnimator` and use the local inside it.
 - **Home shows its cards side by side only when they fit;** with a draft there are three, sized to fit an 820-point-wide iPad in portrait.
 
-### 12.8 Known rough edges
+### 12.8 M4 status (2026-12-24)
+
+| Package | State | Notes |
+|---|---|---|
+| WP-40 Accessibility pass | Done on the simulator | See below. Not tried with real VoiceOver speech or by a person. |
+| WP-41 UI golden path | Done | `Build A BearUITests/GoldenPathUITests.swift`, about a minute to run |
+| WP-42 Performance + device pass | **Simulator part only** | Nothing has been installed or measured on a real iPad. |
+
+Accessibility (§5.3):
+
+- **Text scales.** All text uses `.themeFont(size)`, which grows with the text-size setting. The root view caps the setting at `Theme.largestTextSize` (XXX-Large, the largest standard size). Home, the shelf, Visit, the Fluff Station and the Ta-da card were looked at at that size; two clipping problems found there (the friend-count badge and two meter labels) were fixed.
+- **Spoken descriptions.** A named friend reads as "Toffee the Panda, wearing Heart Glasses, …" and can be activated to play. Symbols inside buttons are hidden from VoiceOver, which stops a tick icon making a button read as "selected". Place tiles say "chosen" rather than "wearing".
+- **One motion switch.** Views read `\.motionReduced` (set at the root from the system Reduce Motion setting, or by a UI test) instead of the system value.
+- **Checked by reading the accessibility tree** on Home, Pick a Friend, the Fluff Station, the Dressing Room, Naming, Visit and the goodbye confirmation: every control there has a label, and worn, selected and favourite states are exposed. The Wish Charm, Ta-da and Settings screens were checked by eye only.
+
+The golden-path UI test launches with `-uiTesting -resetStore`, makes a Honey Bear, pumps fluff, picks a charm, applies Rainy Day, names it with the dice, saves it, hearts it, takes its hat off, **quits and relaunches** to check everything was kept, then checks that a quick tap on Goodbye does nothing and a hold deletes. `-uiTesting` gives the app its own store file (so tests never touch real friends) and calms its animation.
+
+Performance, **simulator only** — these are not the §6.9 device measurements:
+
+- A DEBUG build launched with `-seedFriends 100` fills the shelf with 100 random friends. With that shelf scrolled, the app used about 134 MB (budget: 300 MB in the Dressing Room).
+- The confetti used to keep redrawing forever after it had finished; its timeline now stops.
+- Launch time, frame rate while dressing, and scrolling smoothness were **not** measured. The rasterization contingency in §6.9 has not been needed so far, but that is a simulator impression, not a device result.
+
+Still to do by a person, on a real iPad (§7.4): finish the loop without adult help, rotate and resize mid-flow, force-quit mid-dressing, try VoiceOver and Reduce Motion once each, and listen to the sounds.
+
+### 12.9 Known rough edges
 
 - The backpack is mostly hidden behind the body; it reads mainly through its straps and the corners above the shoulders.
 - Held items are drawn in front of the paw rather than gripped by it. A species-coloured "thumb" overlay is not possible while items stay species-agnostic.

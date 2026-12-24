@@ -6,9 +6,10 @@ struct Confetti: View {
     var pieceCount = 120
     var duration: Double = 2.5
 
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.motionReduced) private var reduceMotion
     @State private var start = Date.now
     @State private var pieces: [Piece] = []
+    @State private var isRunning = false
 
     private struct Piece {
         let x: Double          // start position, 0–1 across the width
@@ -22,7 +23,7 @@ struct Confetti: View {
 
     var body: some View {
         if !reduceMotion {
-            TimelineView(.animation) { timeline in
+            TimelineView(.animation(paused: !isRunning)) { timeline in
                 Canvas { context, size in
                     let elapsed = timeline.date.timeIntervalSince(start)
                     guard elapsed < duration + 1 else { return }
@@ -44,9 +45,13 @@ struct Confetti: View {
             }
             .allowsHitTesting(false)
             .accessibilityHidden(true)
-            .onAppear {
+            .task {
                 start = .now
                 pieces = Self.makePieces(count: pieceCount, duration: duration)
+                isRunning = true
+                // Stop redrawing once every piece has fallen and faded.
+                try? await Task.sleep(for: .seconds(duration + 1.2))
+                isRunning = false
             }
         }
     }

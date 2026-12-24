@@ -20,7 +20,7 @@ struct NamingView: View {
     var body: some View {
         AdaptiveSplit(primaryFraction: 0.58) { _ in
             ZStack(alignment: .top) {
-                PlushieStage(design: friend.design(in: catalog), nameTag: FriendStore.cleanName(name)) {
+                PlushieStage(design: friend.design(in: catalog), nameTag: FriendStore.cleanName(name), friendName: FriendStore.cleanName(name)) {
                     sound?.play(.giggle)
                 }
                     .animation(.spring(response: 0.3, dampingFraction: 0.7), value: name.isEmpty)
@@ -45,13 +45,13 @@ struct NamingView: View {
         VStack(spacing: 22) {
             Spacer(minLength: 0)
             Text("What's my name?")
-                .font(Theme.font(34))
+                .themeFont(34)
                 .foregroundStyle(Theme.cocoa)
                 .multilineTextAlignment(.center)
 
             HStack(spacing: 14) {
                 TextField("Name", text: $name)
-                    .font(Theme.font(32))
+                    .themeFont(32)
                     .foregroundStyle(Theme.cocoa)
                     .multilineTextAlignment(.center)
                     .textInputAutocapitalization(.words)
