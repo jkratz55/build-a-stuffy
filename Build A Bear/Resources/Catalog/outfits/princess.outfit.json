@@ -1,0 +1,11 @@
+{
+  "id": "princess",
+  "name": "Princess",
+  "sortOrder": 10,
+  "items": [
+    "princess-gown",
+    "tiara",
+    "sparkle-slippers",
+    "star-wand"
+  ]
+}

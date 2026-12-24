@@ -1,0 +1,18 @@
+{
+  "id": "sun-hat",
+  "name": "Sun Hat",
+  "slot": "head",
+  "sortOrder": 120,
+  "layers": [
+    {
+      "asset": "item-sun-hat"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    195,
+    -56,
+    610,
+    610
+  ]
+}

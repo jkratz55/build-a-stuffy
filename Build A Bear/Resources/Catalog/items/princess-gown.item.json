@@ -1,0 +1,18 @@
+{
+  "id": "princess-gown",
+  "name": "Princess Gown",
+  "slot": "fullBody",
+  "sortOrder": 10,
+  "layers": [
+    {
+      "asset": "item-princess-gown"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    70,
+    610,
+    860,
+    860
+  ]
+}

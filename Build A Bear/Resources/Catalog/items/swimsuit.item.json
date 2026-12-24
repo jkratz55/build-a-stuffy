@@ -1,0 +1,18 @@
+{
+  "id": "swimsuit",
+  "name": "Watermelon Swimsuit",
+  "slot": "fullBody",
+  "sortOrder": 120,
+  "layers": [
+    {
+      "asset": "item-swimsuit"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    215,
+    645,
+    570,
+    570
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "bow-tie",
+  "name": "Bow Tie",
+  "slot": "neck",
+  "sortOrder": 520,
+  "layers": [
+    {
+      "asset": "item-bow-tie"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    355,
+    619,
+    290,
+    290
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "heart-glasses",
+  "name": "Heart Glasses",
+  "slot": "face",
+  "sortOrder": 510,
+  "layers": [
+    {
+      "asset": "item-heart-glasses"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    220,
+    190,
+    560,
+    560
+  ]
+}

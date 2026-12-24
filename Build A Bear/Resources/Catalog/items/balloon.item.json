@@ -1,0 +1,18 @@
+{
+  "id": "balloon",
+  "name": "Balloon",
+  "slot": "heldLeft",
+  "sortOrder": 100,
+  "layers": [
+    {
+      "asset": "item-balloon"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    -90,
+    440,
+    410,
+    410
+  ]
+}

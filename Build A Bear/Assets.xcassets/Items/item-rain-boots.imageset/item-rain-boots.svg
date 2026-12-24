@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<line x1="408.5" y1="1210.6" x2="399.6" y2="1336" stroke="#3CCF73" stroke-width="180" stroke-linecap="butt"/>
+<ellipse cx="395" cy="1355" rx="129" ry="86" fill="#3CCF73"/>
+<line x1="408.1" y1="1216.6" x2="400" y2="1330" stroke="#84D9A4" stroke-width="168" stroke-linecap="butt"/>
+<ellipse cx="395" cy="1355" rx="123" ry="80" fill="#84D9A4"/>
+<line x1="408.1" y1="1216.1" x2="406.6" y2="1238.1" stroke="#B3E7C7" stroke-width="168" stroke-linecap="butt"/>
+<path d="M 516.1 1368.9 A 123 80 0 0 1 273.9 1368.9 A 184.5 120 0 0 0 516.1 1368.9 Z" fill="#44D179"/>
+<ellipse cx="359" cy="1335" rx="21" ry="21" fill="#44D179"/>
+<ellipse cx="359" cy="1335" rx="17" ry="17" fill="#FFFFFF"/>
+<ellipse cx="359" cy="1337" rx="9" ry="10" fill="#3B2A20"/>
+<ellipse cx="356" cy="1333" rx="3" ry="3" fill="#FFFFFF"/>
+<ellipse cx="431" cy="1335" rx="21" ry="21" fill="#44D179"/>
+<ellipse cx="431" cy="1335" rx="17" ry="17" fill="#FFFFFF"/>
+<ellipse cx="431" cy="1337" rx="9" ry="10" fill="#3B2A20"/>
+<ellipse cx="428" cy="1333" rx="3" ry="3" fill="#FFFFFF"/>
+<path d="M 371 1365 Q 395 1383 419 1365" fill="none" stroke="#44D179" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="591.5" y1="1210.6" x2="600.4" y2="1336" stroke="#3CCF73" stroke-width="180" stroke-linecap="butt"/>
+<ellipse cx="605" cy="1355" rx="129" ry="86" fill="#3CCF73"/>
+<line x1="591.9" y1="1216.6" x2="600" y2="1330" stroke="#84D9A4" stroke-width="168" stroke-linecap="butt"/>
+<ellipse cx="605" cy="1355" rx="123" ry="80" fill="#84D9A4"/>
+<line x1="591.9" y1="1216.1" x2="593.4" y2="1238.1" stroke="#B3E7C7" stroke-width="168" stroke-linecap="butt"/>
+<path d="M 726.1 1368.9 A 123 80 0 0 1 483.9 1368.9 A 184.5 120 0 0 0 726.1 1368.9 Z" fill="#44D179"/>
+<ellipse cx="569" cy="1335" rx="21" ry="21" fill="#44D179"/>
+<ellipse cx="569" cy="1335" rx="17" ry="17" fill="#FFFFFF"/>
+<ellipse cx="569" cy="1337" rx="9" ry="10" fill="#3B2A20"/>
+<ellipse cx="566" cy="1333" rx="3" ry="3" fill="#FFFFFF"/>
+<ellipse cx="641" cy="1335" rx="21" ry="21" fill="#44D179"/>
+<ellipse cx="641" cy="1335" rx="17" ry="17" fill="#FFFFFF"/>
+<ellipse cx="641" cy="1337" rx="9" ry="10" fill="#3B2A20"/>
+<ellipse cx="638" cy="1333" rx="3" ry="3" fill="#FFFFFF"/>
+<path d="M 581 1365 Q 605 1383 629 1365" fill="none" stroke="#44D179" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

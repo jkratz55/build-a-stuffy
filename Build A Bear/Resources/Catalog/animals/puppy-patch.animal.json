@@ -1,0 +1,11 @@
+{
+  "id": "puppy-patch",
+  "name": "Puppy",
+  "sortOrder": 80,
+  "layers": {
+    "back": "animal-puppy-patch-back",
+    "body": "animal-puppy-patch-body",
+    "head": "animal-puppy-patch-head",
+    "front": null
+  }
+}

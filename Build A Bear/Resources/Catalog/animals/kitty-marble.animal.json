@@ -1,0 +1,11 @@
+{
+  "id": "kitty-marble",
+  "name": "Kitty",
+  "sortOrder": 70,
+  "layers": {
+    "back": "animal-kitty-marble-back",
+    "body": "animal-kitty-marble-body",
+    "head": "animal-kitty-marble-head",
+    "front": null
+  }
+}

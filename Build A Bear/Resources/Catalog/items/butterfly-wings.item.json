@@ -1,0 +1,18 @@
+{
+  "id": "butterfly-wings",
+  "name": "Butterfly Wings",
+  "slot": "back",
+  "sortOrder": 510,
+  "layers": [
+    {
+      "asset": "item-butterfly-wings"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    30,
+    400,
+    940,
+    940
+  ]
+}

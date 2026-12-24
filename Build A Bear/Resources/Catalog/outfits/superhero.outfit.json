@@ -1,0 +1,11 @@
+{
+  "id": "superhero",
+  "name": "Superhero",
+  "sortOrder": 20,
+  "items": [
+    "hero-suit",
+    "hero-mask",
+    "hero-cape",
+    "hero-boots"
+  ]
+}

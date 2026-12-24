@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<ellipse cx="345" cy="800" rx="80" ry="80" fill="#2A98F4"/>
+<line x1="348.2" y1="794.9" x2="235.2" y2="977.3" stroke="#2A98F4" stroke-width="160" stroke-linecap="butt"/>
+<ellipse cx="345" cy="800" rx="74" ry="74" fill="#7DBDF2"/>
+<line x1="345" y1="800" x2="238.4" y2="972.2" stroke="#7DBDF2" stroke-width="148" stroke-linecap="butt"/>
+<line x1="251.9" y1="950.4" x2="239.2" y2="970.9" stroke="#FFD76A" stroke-width="148" stroke-linecap="butt"/>
+<ellipse cx="655" cy="800" rx="80" ry="80" fill="#2A98F4"/>
+<line x1="651.8" y1="794.9" x2="764.8" y2="977.3" stroke="#2A98F4" stroke-width="160" stroke-linecap="butt"/>
+<ellipse cx="655" cy="800" rx="74" ry="74" fill="#7DBDF2"/>
+<line x1="655" y1="800" x2="761.6" y2="972.2" stroke="#7DBDF2" stroke-width="148" stroke-linecap="butt"/>
+<line x1="748.1" y1="950.4" x2="760.8" y2="970.9" stroke="#FFD76A" stroke-width="148" stroke-linecap="butt"/>
+<ellipse cx="500" cy="930" rx="235" ry="265" fill="#2A98F4"/>
+<ellipse cx="415" cy="1120" rx="90" ry="90" fill="#2A98F4"/>
+<line x1="415.4" y1="1114" x2="405" y2="1260.4" stroke="#2A98F4" stroke-width="180" stroke-linecap="butt"/>
+<ellipse cx="585" cy="1120" rx="90" ry="90" fill="#2A98F4"/>
+<line x1="584.6" y1="1114" x2="595" y2="1260.4" stroke="#2A98F4" stroke-width="180" stroke-linecap="butt"/>
+<ellipse cx="500" cy="930" rx="229" ry="259" fill="#7DBDF2"/>
+<ellipse cx="415" cy="1120" rx="84" ry="84" fill="#7DBDF2"/>
+<line x1="415" y1="1120" x2="405.4" y2="1254.4" stroke="#7DBDF2" stroke-width="168" stroke-linecap="butt"/>
+<ellipse cx="585" cy="1120" rx="84" ry="84" fill="#7DBDF2"/>
+<line x1="585" y1="1120" x2="594.6" y2="1254.4" stroke="#7DBDF2" stroke-width="168" stroke-linecap="butt"/>
+<path d="M 296.4 1044 Q 500 1070 703.6 1044" fill="none" stroke="#FFD76A" stroke-width="26" stroke-linecap="butt" stroke-linejoin="round"/>
+<rect x="468" y="1031" width="64" height="52" rx="16" ry="16" fill="#FFBC04"/>
+<rect x="474" y="1037" width="52" height="40" rx="10" ry="10" fill="#FFEFB5"/>
+<ellipse cx="500" cy="900" rx="76" ry="76" fill="#F61120"/>
+<ellipse cx="500" cy="900" rx="70" ry="70" fill="#F2666F"/>
+<polygon points="500,853 514.7,882.8 547.6,887.5 523.8,910.7 529.4,943.5 500,928 470.6,943.5 476.2,910.7 452.4,887.5 485.3,882.8" fill="#FFD76A"/>
+</svg>

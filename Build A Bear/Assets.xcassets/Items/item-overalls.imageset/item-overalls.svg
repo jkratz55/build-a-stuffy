@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<ellipse cx="345" cy="800" rx="80" ry="80" fill="#FF578C"/>
+<line x1="348.2" y1="794.9" x2="282" y2="901.7" stroke="#FF578C" stroke-width="160" stroke-linecap="butt"/>
+<ellipse cx="345" cy="800" rx="74" ry="74" fill="#FFA9C4"/>
+<line x1="345" y1="800" x2="285.2" y2="896.6" stroke="#FFA9C4" stroke-width="148" stroke-linecap="butt"/>
+<line x1="295.7" y1="879.7" x2="285.1" y2="896.7" stroke="#FFFFFF" stroke-width="148" stroke-linecap="butt"/>
+<ellipse cx="655" cy="800" rx="80" ry="80" fill="#FF578C"/>
+<line x1="651.8" y1="794.9" x2="718" y2="901.7" stroke="#FF578C" stroke-width="160" stroke-linecap="butt"/>
+<ellipse cx="655" cy="800" rx="74" ry="74" fill="#FFA9C4"/>
+<line x1="655" y1="800" x2="714.8" y2="896.6" stroke="#FFA9C4" stroke-width="148" stroke-linecap="butt"/>
+<line x1="704.3" y1="879.7" x2="714.9" y2="896.7" stroke="#FFFFFF" stroke-width="148" stroke-linecap="butt"/>
+<path d="M 279.5 1000 A 229 259 0 1 1 720.5 1000 Q 500 1022 279.5 1000 Z" fill="#FF578C" stroke="#FF578C" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 279.5 1000 A 229 259 0 1 1 720.5 1000 Q 500 1022 279.5 1000 Z" fill="#FFA9C4"/>
+<path d="M 727.8 956 A 229 259 0 0 1 272.2 956 Z" fill="#3986E1" stroke="#3986E1" stroke-width="12" stroke-linejoin="round"/>
+<ellipse cx="415" cy="1120" rx="90" ry="90" fill="#3986E1"/>
+<line x1="415.4" y1="1114" x2="401.7" y2="1306.6" stroke="#3986E1" stroke-width="180" stroke-linecap="butt"/>
+<line x1="424" y1="842" x2="398" y2="724" stroke="#3986E1" stroke-width="52" stroke-linecap="round"/>
+<ellipse cx="585" cy="1120" rx="90" ry="90" fill="#3986E1"/>
+<line x1="584.6" y1="1114" x2="598.3" y2="1306.6" stroke="#3986E1" stroke-width="180" stroke-linecap="butt"/>
+<line x1="576" y1="842" x2="602" y2="724" stroke="#3986E1" stroke-width="52" stroke-linecap="round"/>
+<rect x="392" y="800" width="216" height="182" rx="32" ry="32" fill="#3986E1"/>
+<path d="M 727.8 956 A 229 259 0 0 1 272.2 956 Z" fill="#86B2E6"/>
+<ellipse cx="415" cy="1120" rx="84" ry="84" fill="#86B2E6"/>
+<line x1="415" y1="1120" x2="402.1" y2="1300.6" stroke="#86B2E6" stroke-width="168" stroke-linecap="butt"/>
+<line x1="424" y1="842" x2="398" y2="724" stroke="#86B2E6" stroke-width="40" stroke-linecap="round"/>
+<ellipse cx="585" cy="1120" rx="84" ry="84" fill="#86B2E6"/>
+<line x1="585" y1="1120" x2="597.9" y2="1300.6" stroke="#86B2E6" stroke-width="168" stroke-linecap="butt"/>
+<line x1="576" y1="842" x2="602" y2="724" stroke="#86B2E6" stroke-width="40" stroke-linecap="round"/>
+<rect x="398" y="806" width="204" height="170" rx="26" ry="26" fill="#86B2E6"/>
+<line x1="403.9" y1="1275" x2="402.1" y2="1301" stroke="#B0CDEF" stroke-width="168" stroke-linecap="butt"/>
+<line x1="596.1" y1="1275" x2="597.9" y2="1301" stroke="#B0CDEF" stroke-width="168" stroke-linecap="butt"/>
+<rect x="440" y="848" width="120" height="92" rx="22" ry="22" fill="#428CE2"/>
+<rect x="444" y="852" width="112" height="84" rx="18" ry="18" fill="#B0CDEF"/>
+<path d="M 452 872 L 548 872" fill="none" stroke="#428CE2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M 500 896.6 C 496 885.8 480 885.8 480 900.2 C 480 911 492 918.2 500 924 C 508 918.2 520 911 520 900.2 C 520 885.8 504 885.8 500 896.6 Z" fill="#FF8FB1"/>
+<ellipse cx="424" cy="836" rx="19" ry="19" fill="#FFC118"/>
+<ellipse cx="424" cy="836" rx="15" ry="15" fill="#FFD76A"/>
+<path d="M 368 1004 Q 362 1056 300 1070" fill="none" stroke="#428CE2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<ellipse cx="576" cy="836" rx="19" ry="19" fill="#FFC118"/>
+<ellipse cx="576" cy="836" rx="15" ry="15" fill="#FFD76A"/>
+<path d="M 632 1004 Q 638 1056 700 1070" fill="none" stroke="#428CE2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M 286 972 L 714 972" fill="none" stroke="#428CE2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M 500 990 L 500 1160" fill="none" stroke="#428CE2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+</svg>

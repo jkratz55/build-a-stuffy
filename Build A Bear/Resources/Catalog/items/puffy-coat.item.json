@@ -1,0 +1,18 @@
+{
+  "id": "puffy-coat",
+  "name": "Puffy Coat",
+  "slot": "top",
+  "sortOrder": 110,
+  "layers": [
+    {
+      "asset": "item-puffy-coat"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    160,
+    620,
+    680,
+    680
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pajama-party",
+  "name": "Pajama Party",
+  "sortOrder": 30,
+  "items": [
+    "pj-top",
+    "pj-bottoms",
+    "fuzzy-slippers",
+    "sleep-cap",
+    "storybook"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lollipop",
+  "name": "Lollipop",
+  "slot": "heldRight",
+  "sortOrder": 500,
+  "layers": [
+    {
+      "asset": "item-lollipop"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    650,
+    760,
+    320,
+    320
+  ]
+}

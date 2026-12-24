@@ -1,0 +1,18 @@
+{
+  "id": "jeans",
+  "name": "Blue Jeans",
+  "slot": "bottom",
+  "sortOrder": 60,
+  "layers": [
+    {
+      "asset": "item-jeans"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    240,
+    881,
+    520,
+    520
+  ]
+}

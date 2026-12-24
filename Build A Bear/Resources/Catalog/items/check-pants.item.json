@@ -1,0 +1,18 @@
+{
+  "id": "check-pants",
+  "name": "Checkered Pants",
+  "slot": "bottom",
+  "sortOrder": 70,
+  "layers": [
+    {
+      "asset": "item-check-pants"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    240,
+    885,
+    520,
+    520
+  ]
+}

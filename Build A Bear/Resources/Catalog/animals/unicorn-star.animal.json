@@ -1,0 +1,11 @@
+{
+  "id": "unicorn-star",
+  "name": "Unicorn",
+  "sortOrder": 90,
+  "layers": {
+    "back": "animal-unicorn-star-back",
+    "body": "animal-unicorn-star-body",
+    "head": "animal-unicorn-star-head",
+    "front": "animal-unicorn-star-front"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fox-maple",
+  "name": "Fox",
+  "sortOrder": 100,
+  "layers": {
+    "back": "animal-fox-maple-back",
+    "body": "animal-fox-maple-body",
+    "head": "animal-fox-maple-head",
+    "front": null
+  }
+}

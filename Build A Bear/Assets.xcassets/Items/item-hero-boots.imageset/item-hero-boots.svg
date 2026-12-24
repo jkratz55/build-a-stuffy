@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<line x1="409.4" y1="1198" x2="399.6" y2="1336" stroke="#F61120" stroke-width="180" stroke-linecap="butt"/>
+<ellipse cx="395" cy="1355" rx="125" ry="82" fill="#F61120"/>
+<line x1="409" y1="1204" x2="400" y2="1330" stroke="#F2666F" stroke-width="168" stroke-linecap="butt"/>
+<ellipse cx="395" cy="1355" rx="119" ry="76" fill="#F2666F"/>
+<line x1="409" y1="1204.7" x2="407.1" y2="1230.6" stroke="#FFD76A" stroke-width="168" stroke-linecap="butt"/>
+<path d="M 510.5 1373.4 A 119 76 0 0 1 279.5 1373.4 A 178.5 114 0 0 0 510.5 1373.4 Z" fill="#F72E3B"/>
+<ellipse cx="361" cy="1347" rx="30" ry="14" fill="#FFFFFF" transform="rotate(-14 361 1347)" opacity="0.5"/>
+<line x1="590.6" y1="1198" x2="600.4" y2="1336" stroke="#F61120" stroke-width="180" stroke-linecap="butt"/>
+<ellipse cx="605" cy="1355" rx="125" ry="82" fill="#F61120"/>
+<line x1="591" y1="1204" x2="600" y2="1330" stroke="#F2666F" stroke-width="168" stroke-linecap="butt"/>
+<ellipse cx="605" cy="1355" rx="119" ry="76" fill="#F2666F"/>
+<line x1="591" y1="1204.7" x2="592.9" y2="1230.6" stroke="#FFD76A" stroke-width="168" stroke-linecap="butt"/>
+<path d="M 720.5 1373.4 A 119 76 0 0 1 489.5 1373.4 A 178.5 114 0 0 0 720.5 1373.4 Z" fill="#F72E3B"/>
+<ellipse cx="571" cy="1347" rx="30" ry="14" fill="#FFFFFF" transform="rotate(-14 571 1347)" opacity="0.5"/>
+</svg>

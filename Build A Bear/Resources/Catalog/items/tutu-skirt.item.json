@@ -1,0 +1,18 @@
+{
+  "id": "tutu-skirt",
+  "name": "Tutu Skirt",
+  "slot": "bottom",
+  "sortOrder": 100,
+  "layers": [
+    {
+      "asset": "item-tutu-skirt"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    160,
+    770,
+    680,
+    680
+  ]
+}

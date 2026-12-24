@@ -1,0 +1,18 @@
+{
+  "id": "fuzzy-slippers",
+  "name": "Fuzzy Slippers",
+  "slot": "feet",
+  "sortOrder": 30,
+  "layers": [
+    {
+      "asset": "item-fuzzy-slippers"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    250,
+    1110,
+    500,
+    500
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "astronaut",
+  "name": "Astronaut",
+  "sortOrder": 50,
+  "items": [
+    "space-suit",
+    "space-helmet",
+    "moon-boots",
+    "toy-rocket"
+  ]
+}

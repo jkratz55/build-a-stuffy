@@ -1,0 +1,18 @@
+{
+  "id": "sleep-cap",
+  "name": "Sleepy Cap",
+  "slot": "head",
+  "sortOrder": 30,
+  "layers": [
+    {
+      "asset": "item-sleep-cap"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    285,
+    0,
+    530,
+    530
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "koala-gum",
+  "name": "Koala",
+  "sortOrder": 110,
+  "layers": {
+    "back": null,
+    "body": "animal-koala-gum-body",
+    "head": "animal-koala-gum-head",
+    "front": null
+  }
+}

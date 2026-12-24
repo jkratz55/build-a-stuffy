@@ -1,0 +1,18 @@
+{
+  "id": "ballet-slippers",
+  "name": "Ballet Slippers",
+  "slot": "feet",
+  "sortOrder": 40,
+  "layers": [
+    {
+      "asset": "item-ballet-slippers"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    240,
+    1060,
+    520,
+    520
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "hoodie",
+  "name": "Cozy Hoodie",
+  "slot": "top",
+  "sortOrder": 520,
+  "layers": [
+    {
+      "asset": "item-hoodie-hood",
+      "band": "back"
+    },
+    {
+      "asset": "item-hoodie-body"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    150,
+    580,
+    700,
+    700
+  ]
+}

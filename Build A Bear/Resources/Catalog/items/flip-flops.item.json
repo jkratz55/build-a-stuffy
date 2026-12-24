@@ -1,0 +1,22 @@
+{
+  "id": "flip-flops",
+  "name": "Flip-Flops",
+  "slot": "feet",
+  "sortOrder": 120,
+  "layers": [
+    {
+      "asset": "item-flip-flops-sole",
+      "band": "back"
+    },
+    {
+      "asset": "item-flip-flops-strap"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    250,
+    1115,
+    500,
+    500
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pj-top",
+  "name": "Starry Pajama Top",
+  "slot": "top",
+  "sortOrder": 30,
+  "layers": [
+    {
+      "asset": "item-pj-top"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    150,
+    580,
+    700,
+    700
+  ]
+}

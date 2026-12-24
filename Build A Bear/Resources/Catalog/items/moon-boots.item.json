@@ -1,0 +1,18 @@
+{
+  "id": "moon-boots",
+  "name": "Moon Boots",
+  "slot": "feet",
+  "sortOrder": 50,
+  "layers": [
+    {
+      "asset": "item-moon-boots"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    230,
+    1066,
+    540,
+    540
+  ]
+}

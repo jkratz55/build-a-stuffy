@@ -1,0 +1,18 @@
+{
+  "id": "scrub-pants",
+  "name": "Scrub Pants",
+  "slot": "bottom",
+  "sortOrder": 80,
+  "layers": [
+    {
+      "asset": "item-scrub-pants"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    240,
+    888,
+    520,
+    520
+  ]
+}

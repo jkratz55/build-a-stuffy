@@ -1,0 +1,18 @@
+{
+  "id": "ice-cream",
+  "name": "Ice Cream",
+  "slot": "heldRight",
+  "sortOrder": 120,
+  "layers": [
+    {
+      "asset": "item-ice-cream"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    610,
+    655,
+    430,
+    430
+  ]
+}

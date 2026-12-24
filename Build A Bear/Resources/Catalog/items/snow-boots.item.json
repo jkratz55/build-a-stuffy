@@ -1,0 +1,18 @@
+{
+  "id": "snow-boots",
+  "name": "Snow Boots",
+  "slot": "feet",
+  "sortOrder": 110,
+  "layers": [
+    {
+      "asset": "item-snow-boots"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    250,
+    1085,
+    500,
+    500
+  ]
+}

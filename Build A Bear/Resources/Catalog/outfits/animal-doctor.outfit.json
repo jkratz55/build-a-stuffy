@@ -1,0 +1,11 @@
+{
+  "id": "animal-doctor",
+  "name": "Animal Doctor",
+  "sortOrder": 80,
+  "items": [
+    "doctor-coat",
+    "scrub-pants",
+    "stethoscope",
+    "doctor-bag"
+  ]
+}

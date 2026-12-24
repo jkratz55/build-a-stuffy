@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<path d="M 723.8 985 A 229 259 0 0 1 276.2 985 Z" fill="#3484DA" stroke="#3484DA" stroke-width="12" stroke-linejoin="round"/>
+<ellipse cx="415" cy="1120" rx="90" ry="90" fill="#3484DA"/>
+<line x1="415.4" y1="1114" x2="402.3" y2="1298.2" stroke="#3484DA" stroke-width="180" stroke-linecap="butt"/>
+<ellipse cx="585" cy="1120" rx="90" ry="90" fill="#3484DA"/>
+<line x1="584.6" y1="1114" x2="597.7" y2="1298.2" stroke="#3484DA" stroke-width="180" stroke-linecap="butt"/>
+<path d="M 723.8 985 A 229 259 0 0 1 276.2 985 Z" fill="#7FAEE0"/>
+<ellipse cx="415" cy="1120" rx="84" ry="84" fill="#7FAEE0"/>
+<line x1="415" y1="1120" x2="402.7" y2="1292.2" stroke="#7FAEE0" stroke-width="168" stroke-linecap="butt"/>
+<ellipse cx="585" cy="1120" rx="84" ry="84" fill="#7FAEE0"/>
+<line x1="585" y1="1120" x2="597.3" y2="1292.2" stroke="#7FAEE0" stroke-width="168" stroke-linecap="butt"/>
+<line x1="404.4" y1="1268.7" x2="402.7" y2="1292.6" stroke="#B4D0ED" stroke-width="168" stroke-linecap="butt"/>
+<line x1="595.6" y1="1268.7" x2="597.3" y2="1292.6" stroke="#B4D0ED" stroke-width="168" stroke-linecap="butt"/>
+<path d="M 284 995 L 716 995" fill="none" stroke="#5F9EE2" stroke-width="20" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M 500 1012 L 500 1066 Q 498 1092 474 1094" fill="none" stroke="#FFE6A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M 352 1010 Q 350 1064 308 1070" fill="none" stroke="#FFE6A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M 648 1010 Q 650 1064 692 1070" fill="none" stroke="#FFE6A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<ellipse cx="500" cy="995" rx="11" ry="11" fill="#FFD76A"/>
+<ellipse cx="500" cy="995" rx="5" ry="5" fill="#FFBC04"/>
+<path d="M 350.6 1153.6 L 343.1 1258.6" fill="none" stroke="#FFE6A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M 649.4 1153.6 L 656.9 1258.6" fill="none" stroke="#FFE6A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+</svg>

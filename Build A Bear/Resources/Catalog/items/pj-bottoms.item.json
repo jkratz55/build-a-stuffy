@@ -1,0 +1,13 @@
+{
+  "id": "pj-bottoms",
+  "name": "Starry Pajama Pants",
+  "slot": "bottom",
+  "sortOrder": 30,
+  "layers": [
+    {
+      "asset": "item-pj-bottoms"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": null
+}

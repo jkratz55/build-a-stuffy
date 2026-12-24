@@ -1,0 +1,12 @@
+{
+  "id": "rainy-day",
+  "name": "Rainy Day",
+  "sortOrder": 60,
+  "items": [
+    "raincoat",
+    "jeans",
+    "rain-boots",
+    "rain-hat",
+    "umbrella"
+  ]
+}

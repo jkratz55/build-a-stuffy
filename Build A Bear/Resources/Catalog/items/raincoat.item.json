@@ -1,0 +1,18 @@
+{
+  "id": "raincoat",
+  "name": "Raincoat",
+  "slot": "top",
+  "sortOrder": 60,
+  "layers": [
+    {
+      "asset": "item-raincoat"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    130,
+    534,
+    740,
+    740
+  ]
+}

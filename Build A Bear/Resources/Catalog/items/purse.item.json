@@ -1,0 +1,18 @@
+{
+  "id": "purse",
+  "name": "Purse",
+  "slot": "heldLeft",
+  "sortOrder": 500,
+  "layers": [
+    {
+      "asset": "item-purse"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    85,
+    950,
+    260,
+    260
+  ]
+}

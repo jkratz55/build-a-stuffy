@@ -1,0 +1,11 @@
+{
+  "id": "bear-cotton-candy",
+  "name": "Cotton Candy Bear",
+  "sortOrder": 50,
+  "layers": {
+    "back": "animal-bear-cotton-candy-back",
+    "body": "animal-bear-cotton-candy-body",
+    "head": "animal-bear-cotton-candy-head",
+    "front": null
+  }
+}

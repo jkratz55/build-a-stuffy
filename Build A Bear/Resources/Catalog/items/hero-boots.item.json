@@ -1,0 +1,18 @@
+{
+  "id": "hero-boots",
+  "name": "Hero Boots",
+  "slot": "feet",
+  "sortOrder": 20,
+  "layers": [
+    {
+      "asset": "item-hero-boots"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    240,
+    1070,
+    520,
+    520
+  ]
+}

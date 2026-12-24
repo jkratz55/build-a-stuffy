@@ -1,0 +1,22 @@
+{
+  "id": "hero-cape",
+  "name": "Hero Cape",
+  "slot": "back",
+  "sortOrder": 20,
+  "layers": [
+    {
+      "asset": "item-hero-cape-cape"
+    },
+    {
+      "asset": "item-hero-cape-clasp",
+      "band": "neck"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    60,
+    510,
+    880,
+    880
+  ]
+}

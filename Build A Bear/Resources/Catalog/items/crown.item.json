@@ -1,0 +1,18 @@
+{
+  "id": "crown",
+  "name": "Royal Crown",
+  "slot": "head",
+  "sortOrder": 520,
+  "layers": [
+    {
+      "asset": "item-crown"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    285,
+    0,
+    430,
+    430
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fairy",
+  "name": "Fairy",
+  "sortOrder": 90,
+  "items": [
+    "petal-dress",
+    "fairy-wings",
+    "flower-crown",
+    "flower-basket"
+  ]
+}

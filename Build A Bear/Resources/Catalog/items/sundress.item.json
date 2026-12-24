@@ -1,0 +1,13 @@
+{
+  "id": "sundress",
+  "name": "Sundress",
+  "slot": "fullBody",
+  "sortOrder": 500,
+  "layers": [
+    {
+      "asset": "item-sundress"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": null
+}

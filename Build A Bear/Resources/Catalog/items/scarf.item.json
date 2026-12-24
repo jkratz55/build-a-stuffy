@@ -1,0 +1,18 @@
+{
+  "id": "scarf",
+  "name": "Stripy Scarf",
+  "slot": "neck",
+  "sortOrder": 110,
+  "layers": [
+    {
+      "asset": "item-scarf"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    310,
+    640,
+    380,
+    380
+  ]
+}

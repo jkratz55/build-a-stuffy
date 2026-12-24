@@ -1,0 +1,18 @@
+{
+  "id": "star-wand",
+  "name": "Star Wand",
+  "slot": "heldRight",
+  "sortOrder": 10,
+  "layers": [
+    {
+      "asset": "item-star-wand"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    628,
+    705,
+    390,
+    390
+  ]
+}

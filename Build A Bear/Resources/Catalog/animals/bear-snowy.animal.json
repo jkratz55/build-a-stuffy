@@ -1,0 +1,11 @@
+{
+  "id": "bear-snowy",
+  "name": "Snowy Bear",
+  "sortOrder": 30,
+  "layers": {
+    "back": "animal-bear-snowy-back",
+    "body": "animal-bear-snowy-body",
+    "head": "animal-bear-snowy-head",
+    "front": null
+  }
+}

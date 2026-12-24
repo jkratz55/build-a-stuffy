@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<path d="M 723.8 985 A 229 259 0 0 1 276.2 985 Z" fill="#57B3F7" stroke="#57B3F7" stroke-width="12" stroke-linejoin="round"/>
+<ellipse cx="415" cy="1120" rx="90" ry="90" fill="#57B3F7"/>
+<line x1="415.4" y1="1114" x2="402" y2="1302.4" stroke="#57B3F7" stroke-width="180" stroke-linecap="butt"/>
+<ellipse cx="585" cy="1120" rx="90" ry="90" fill="#57B3F7"/>
+<line x1="584.6" y1="1114" x2="598" y2="1302.4" stroke="#57B3F7" stroke-width="180" stroke-linecap="butt"/>
+<path d="M 723.8 985 A 229 259 0 0 1 276.2 985 Z" fill="#A9D6F7"/>
+<ellipse cx="415" cy="1120" rx="84" ry="84" fill="#A9D6F7"/>
+<line x1="415" y1="1120" x2="402.4" y2="1296.4" stroke="#A9D6F7" stroke-width="168" stroke-linecap="butt"/>
+<ellipse cx="585" cy="1120" rx="84" ry="84" fill="#A9D6F7"/>
+<line x1="585" y1="1120" x2="597.6" y2="1296.4" stroke="#A9D6F7" stroke-width="168" stroke-linecap="butt"/>
+<path d="M 284 994 L 716 994" fill="none" stroke="#FFFDF8" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/>
+<line x1="403.9" y1="1275.9" x2="402.4" y2="1295.9" stroke="#FFFDF8" stroke-width="168" stroke-linecap="butt"/>
+<line x1="596.1" y1="1275.9" x2="597.6" y2="1295.9" stroke="#FFFDF8" stroke-width="168" stroke-linecap="butt"/>
+<path d="M 500 1006 Q 478 1046 470 1062 M 500 1006 Q 522 1046 530 1062" fill="none" stroke="#FFD76A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 500 1006 C 440 980 440 1036 500 1006 C 560 980 560 1036 500 1006" fill="none" stroke="#FFD76A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="372,1051 377,1063.1 390.1,1064.1 380.1,1072.6 383.2,1085.4 372,1078.5 360.8,1085.4 363.9,1072.6 353.9,1064.1 367,1063.1" fill="#FFD76A"/>
+<polygon points="628,1141 633,1153.1 646.1,1154.1 636.1,1162.6 639.2,1175.4 628,1168.5 616.8,1175.4 619.9,1162.6 609.9,1154.1 623,1153.1" fill="#FFD76A"/>
+<polygon points="420,1217 424,1226.5 434.3,1227.4 426.4,1234.1 428.8,1244.1 420,1238.8 411.2,1244.1 413.6,1234.1 405.7,1227.4 416,1226.5" fill="#FFD76A"/>
+<polygon points="560,1077 563.4,1085.3 572.4,1086 565.6,1091.8 567.6,1100.5 560,1095.8 552.4,1100.5 554.4,1091.8 547.6,1086 556.6,1085.3" fill="#FFD76A"/>
+<polygon points="356,1224 359.2,1231.6 367.4,1232.3 361.1,1237.7 363.1,1245.7 356,1241.4 348.9,1245.7 350.9,1237.7 344.6,1232.3 352.8,1231.6" fill="#FFD76A"/>
+<path d="M 618 1051 A 17 17 0 1 0 618 1085 A 23 23 0 0 1 618 1051 Z" fill="#FFFFFF" transform="rotate(-25 623.1 1068)"/>
+<path d="M 388 1141 A 17 17 0 1 0 388 1175 A 23 23 0 0 1 388 1141 Z" fill="#FFFFFF" transform="rotate(-25 393.1 1158)"/>
+<path d="M 590 1218 A 14 14 0 1 0 590 1246 A 18.9 18.9 0 0 1 590 1218 Z" fill="#FFFFFF" transform="rotate(-25 594.2 1232)"/>
+</svg>

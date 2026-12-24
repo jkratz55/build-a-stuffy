@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<line x1="345" y1="800" x2="215" y2="1010" stroke="#55301A" stroke-width="132" stroke-linecap="round"/>
+<line x1="655" y1="800" x2="785" y2="1010" stroke="#55301A" stroke-width="132" stroke-linecap="round"/>
+<line x1="345" y1="800" x2="215" y2="1010" stroke="#8B5A3C" stroke-width="120" stroke-linecap="round"/>
+<line x1="655" y1="800" x2="785" y2="1010" stroke="#8B5A3C" stroke-width="120" stroke-linecap="round"/>
+<line x1="415" y1="1120" x2="400" y2="1330" stroke="#55301A" stroke-width="152" stroke-linecap="round"/>
+<line x1="585" y1="1120" x2="600" y2="1330" stroke="#55301A" stroke-width="152" stroke-linecap="round"/>
+<line x1="415" y1="1120" x2="400" y2="1330" stroke="#8B5A3C" stroke-width="140" stroke-linecap="round"/>
+<line x1="585" y1="1120" x2="600" y2="1330" stroke="#8B5A3C" stroke-width="140" stroke-linecap="round"/>
+<ellipse cx="500" cy="930" rx="221" ry="251" fill="#55301A"/>
+<ellipse cx="500" cy="930" rx="215" ry="245" fill="#8B5A3C"/>
+<ellipse cx="500" cy="965" rx="136" ry="158" fill="#D9B08C"/>
+<path d="M 500 822 L 500 1108" fill="none" stroke="#D08B4D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M 707.7 993.4 A 215 245 0 0 1 313.8 1052.5 A 249.4 284.2 0 0 0 707.7 993.4 Z" fill="#6E4329"/>
+<ellipse cx="500" cy="742" rx="120" ry="30" fill="#6E4329"/>
+<ellipse cx="395" cy="1355" rx="111" ry="68" fill="#55301A"/>
+<ellipse cx="605" cy="1355" rx="111" ry="68" fill="#55301A"/>
+<ellipse cx="395" cy="1355" rx="105" ry="62" fill="#8B5A3C"/>
+<ellipse cx="605" cy="1355" rx="105" ry="62" fill="#8B5A3C"/>
+<ellipse cx="215" cy="1024" rx="30" ry="26" fill="#8B5A3C"/>
+<ellipse cx="395" cy="1361" rx="66" ry="36" fill="#8B5A3C"/>
+<ellipse cx="785" cy="1024" rx="30" ry="26" fill="#8B5A3C"/>
+<ellipse cx="605" cy="1361" rx="66" ry="36" fill="#8B5A3C"/>
+<path d="M 215 1045.8 C 177.5 1023.2 195.5 994.5 215 1012.5 C 234.5 994.5 252.5 1023.2 215 1045.8 Z" fill="#D9B08C"/>
+<path d="M 395 1393.2 C 341 1360.8 366.9 1319.4 395 1345.3 C 423.1 1319.4 449 1360.8 395 1393.2 Z" fill="#D9B08C"/>
+<path d="M 785 1045.8 C 747.5 1023.2 765.5 994.5 785 1012.5 C 804.5 994.5 822.5 1023.2 785 1045.8 Z" fill="#D9B08C"/>
+<path d="M 605 1393.2 C 551 1360.8 576.9 1319.4 605 1345.3 C 633.1 1319.4 659 1360.8 605 1393.2 Z" fill="#D9B08C"/>
+</svg>

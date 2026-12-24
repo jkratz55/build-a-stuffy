@@ -1,0 +1,22 @@
+{
+  "id": "backpack",
+  "name": "Backpack",
+  "slot": "back",
+  "sortOrder": 500,
+  "layers": [
+    {
+      "asset": "item-backpack-pack"
+    },
+    {
+      "asset": "item-backpack-straps",
+      "band": "neck"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    170,
+    540,
+    660,
+    660
+  ]
+}

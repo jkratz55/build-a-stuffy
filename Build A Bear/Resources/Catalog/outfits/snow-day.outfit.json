@@ -1,0 +1,12 @@
+{
+  "id": "snow-day",
+  "name": "Snow Day",
+  "sortOrder": 110,
+  "items": [
+    "puffy-coat",
+    "snow-pants",
+    "beanie",
+    "scarf",
+    "snow-boots"
+  ]
+}

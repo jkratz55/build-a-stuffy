@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<path d="M 279 862 C 332 852 394 790 404 694 L 440 688 C 440 780 560 780 560 688 L 596 694 C 606 790 668 852 721 862 A 229 259 0 1 1 279 862 Z" fill="#FF3A59" stroke="#FF3A59" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 279 862 C 332 852 394 790 404 694 L 440 688 C 440 780 560 780 560 688 L 596 694 C 606 790 668 852 721 862 A 229 259 0 1 1 279 862 Z" fill="#FF8C9E"/>
+<path d="M 321.3 1092 L 678.7 1092 A 229 259 0 0 1 662.9 1112 L 337.1 1112 A 229 259 0 0 1 321.3 1092 Z" fill="#FFF6E9"/>
+<path d="M 337.1 1112 L 662.9 1112 A 229 259 0 0 1 337.1 1112 Z" fill="#8EDB9A"/>
+<ellipse cx="420" cy="830" rx="9" ry="15" fill="#9A3D5E" transform="rotate(-14 420 830)"/>
+<ellipse cx="580" cy="830" rx="9" ry="15" fill="#9A3D5E" transform="rotate(14 580 830)"/>
+<ellipse cx="500" cy="880" rx="9" ry="15" fill="#9A3D5E"/>
+<ellipse cx="352" cy="920" rx="9" ry="15" fill="#9A3D5E" transform="rotate(-18 352 920)"/>
+<ellipse cx="648" cy="920" rx="9" ry="15" fill="#9A3D5E" transform="rotate(18 648 920)"/>
+<ellipse cx="436" cy="960" rx="9" ry="15" fill="#9A3D5E" transform="rotate(-8 436 960)"/>
+<ellipse cx="564" cy="960" rx="9" ry="15" fill="#9A3D5E" transform="rotate(8 564 960)"/>
+<ellipse cx="340" cy="1030" rx="9" ry="15" fill="#9A3D5E" transform="rotate(-16 340 1030)"/>
+<ellipse cx="660" cy="1030" rx="9" ry="15" fill="#9A3D5E" transform="rotate(16 660 1030)"/>
+<ellipse cx="500" cy="1024" rx="9" ry="15" fill="#9A3D5E"/>
+<ellipse cx="414" cy="1062" rx="9" ry="15" fill="#9A3D5E" transform="rotate(-8 414 1062)"/>
+<ellipse cx="586" cy="1062" rx="9" ry="15" fill="#9A3D5E" transform="rotate(8 586 1062)"/>
+<path d="M 440 692 C 440 780 560 780 560 692" fill="none" stroke="#8EDB9A" stroke-width="12" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M 283 860 C 332 852 394 790 404 694" fill="none" stroke="#8EDB9A" stroke-width="10" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M 596 694 C 606 790 668 852 717 862" fill="none" stroke="#8EDB9A" stroke-width="10" stroke-linecap="butt" stroke-linejoin="round"/>
+</svg>

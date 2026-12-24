@@ -1,0 +1,11 @@
+{
+  "id": "birthday",
+  "name": "Birthday Party",
+  "sortOrder": 100,
+  "items": [
+    "party-tee",
+    "tutu-skirt",
+    "party-hat",
+    "balloon"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "umbrella",
+  "name": "Rainbow Umbrella",
+  "slot": "heldLeft",
+  "sortOrder": 60,
+  "layers": [
+    {
+      "asset": "item-umbrella"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    -156,
+    535,
+    640,
+    640
+  ]
+}

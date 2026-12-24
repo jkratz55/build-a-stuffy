@@ -1,0 +1,18 @@
+{
+  "id": "flower-crown",
+  "name": "Flower Crown",
+  "slot": "head",
+  "sortOrder": 90,
+  "layers": [
+    {
+      "asset": "item-flower-crown"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    295,
+    70,
+    410,
+    410
+  ]
+}

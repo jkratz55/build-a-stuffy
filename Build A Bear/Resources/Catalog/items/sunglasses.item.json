@@ -1,0 +1,18 @@
+{
+  "id": "sunglasses",
+  "name": "Sunglasses",
+  "slot": "face",
+  "sortOrder": 120,
+  "layers": [
+    {
+      "asset": "item-sunglasses"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    220,
+    185,
+    560,
+    560
+  ]
+}

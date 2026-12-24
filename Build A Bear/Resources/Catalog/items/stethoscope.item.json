@@ -1,0 +1,18 @@
+{
+  "id": "stethoscope",
+  "name": "Stethoscope",
+  "slot": "neck",
+  "sortOrder": 80,
+  "layers": [
+    {
+      "asset": "item-stethoscope"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    330,
+    633,
+    340,
+    340
+  ]
+}

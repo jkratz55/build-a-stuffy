@@ -1,0 +1,32 @@
+[
+  {
+    "id": "star",
+    "name": "Star",
+    "asset": "charm-star"
+  },
+  {
+    "id": "moon",
+    "name": "Moon",
+    "asset": "charm-moon"
+  },
+  {
+    "id": "rainbow",
+    "name": "Rainbow",
+    "asset": "charm-rainbow"
+  },
+  {
+    "id": "flower",
+    "name": "Flower",
+    "asset": "charm-flower"
+  },
+  {
+    "id": "butterfly",
+    "name": "Butterfly",
+    "asset": "charm-butterfly"
+  },
+  {
+    "id": "cloud",
+    "name": "Cloud",
+    "asset": "charm-cloud"
+  }
+]

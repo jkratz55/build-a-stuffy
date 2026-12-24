@@ -1,0 +1,11 @@
+{
+  "id": "bear-panda",
+  "name": "Panda",
+  "sortOrder": 40,
+  "layers": {
+    "back": "animal-bear-panda-back",
+    "body": "animal-bear-panda-body",
+    "head": "animal-bear-panda-head",
+    "front": null
+  }
+}

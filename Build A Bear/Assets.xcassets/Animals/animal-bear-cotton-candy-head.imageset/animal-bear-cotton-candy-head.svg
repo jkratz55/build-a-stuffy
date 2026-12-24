@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<ellipse cx="290" cy="292" rx="98" ry="98" fill="#E8649B"/>
+<ellipse cx="710" cy="292" rx="98" ry="98" fill="#E8649B"/>
+<ellipse cx="290" cy="292" rx="92" ry="92" fill="#F9B7D0"/>
+<ellipse cx="710" cy="292" rx="92" ry="92" fill="#F9B7D0"/>
+<ellipse cx="290" cy="298" rx="54" ry="54" fill="#E3D4FA"/>
+<ellipse cx="710" cy="298" rx="54" ry="54" fill="#E3D4FA"/>
+<path d="M 256 238 Q 256 262 280 262 Q 256 262 256 286 Q 256 262 232 262 Q 256 262 256 238 Z" fill="#FFFFFF"/>
+<path d="M 300 215 Q 300 228 313 228 Q 300 228 300 241 Q 300 228 287 228 Q 300 228 300 215 Z" fill="#FFD76A"/>
+<path d="M 236 301 Q 236 312 247 312 Q 236 312 236 323 Q 236 312 225 312 Q 236 312 236 301 Z" fill="#FFD76A"/>
+<path d="M 744 238 Q 744 262 768 262 Q 744 262 744 286 Q 744 262 720 262 Q 744 262 744 238 Z" fill="#FFFFFF"/>
+<path d="M 700 215 Q 700 228 713 228 Q 700 228 700 241 Q 700 228 687 228 Q 700 228 700 215 Z" fill="#FFD76A"/>
+<path d="M 764 301 Q 764 312 775 312 Q 764 312 764 323 Q 764 312 753 312 Q 764 312 764 301 Z" fill="#FFD76A"/>
+<ellipse cx="500" cy="480" rx="276" ry="251" fill="#E8649B"/>
+<ellipse cx="500" cy="480" rx="270" ry="245" fill="#F9B7D0"/>
+<path d="M 753.7 563.8 A 270 245 0 0 1 246.3 563.8 A 329.4 298.9 0 0 0 753.7 563.8 Z" fill="#E88DB3"/>
+<ellipse cx="500" cy="566" rx="108" ry="84" fill="#E3D4FA"/>
+<ellipse cx="316" cy="552" rx="40" ry="31" fill="#FF8FB1" opacity="0.4"/>
+<ellipse cx="405" cy="465" rx="25" ry="29" fill="#3B2A20"/>
+<ellipse cx="397" cy="455" rx="9" ry="9" fill="#FFFFFF"/>
+<ellipse cx="414" cy="476" rx="4.5" ry="4.5" fill="#FFFFFF"/>
+<ellipse cx="684" cy="552" rx="40" ry="31" fill="#FF8FB1" opacity="0.4"/>
+<ellipse cx="595" cy="465" rx="25" ry="29" fill="#3B2A20"/>
+<ellipse cx="587" cy="455" rx="9" ry="9" fill="#FFFFFF"/>
+<ellipse cx="604" cy="476" rx="4.5" ry="4.5" fill="#FFFFFF"/>
+<ellipse cx="500" cy="533" rx="36" ry="26" fill="#9A4E78"/>
+<ellipse cx="489" cy="525" rx="11" ry="6" fill="#FFFFFF" opacity="0.6"/>
+<path d="M 500 560 L 500 582 M 468 584 Q 484 604 500 584 Q 516 604 532 584" fill="none" stroke="#9A4E78" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

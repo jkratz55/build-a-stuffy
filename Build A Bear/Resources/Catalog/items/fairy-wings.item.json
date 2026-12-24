@@ -1,0 +1,18 @@
+{
+  "id": "fairy-wings",
+  "name": "Fairy Wings",
+  "slot": "back",
+  "sortOrder": 90,
+  "layers": [
+    {
+      "asset": "item-fairy-wings"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    10,
+    300,
+    980,
+    980
+  ]
+}

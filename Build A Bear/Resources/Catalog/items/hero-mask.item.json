@@ -1,0 +1,18 @@
+{
+  "id": "hero-mask",
+  "name": "Hero Mask",
+  "slot": "face",
+  "sortOrder": 20,
+  "layers": [
+    {
+      "asset": "item-hero-mask"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    220,
+    190,
+    560,
+    560
+  ]
+}

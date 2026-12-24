@@ -1,0 +1,18 @@
+{
+  "id": "petal-dress",
+  "name": "Petal Dress",
+  "slot": "fullBody",
+  "sortOrder": 90,
+  "layers": [
+    {
+      "asset": "item-petal-dress"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    170,
+    630,
+    660,
+    660
+  ]
+}

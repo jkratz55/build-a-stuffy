@@ -1,0 +1,18 @@
+{
+  "id": "tutu-leotard",
+  "name": "Ballet Tutu",
+  "slot": "fullBody",
+  "sortOrder": 40,
+  "layers": [
+    {
+      "asset": "item-tutu-leotard"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    110,
+    560,
+    780,
+    780
+  ]
+}

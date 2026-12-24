@@ -1,0 +1,18 @@
+{
+  "id": "flower-basket",
+  "name": "Flower Basket",
+  "slot": "heldLeft",
+  "sortOrder": 90,
+  "layers": [
+    {
+      "asset": "item-flower-basket"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    60,
+    945,
+    310,
+    310
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "bow-headband",
+  "name": "Bow Headband",
+  "slot": "head",
+  "sortOrder": 510,
+  "layers": [
+    {
+      "asset": "item-bow-headband"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    215,
+    0,
+    570,
+    570
+  ]
+}

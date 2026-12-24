@@ -1,0 +1,18 @@
+{
+  "id": "chef-hat",
+  "name": "Chef Hat",
+  "slot": "head",
+  "sortOrder": 70,
+  "layers": [
+    {
+      "asset": "item-chef-hat"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    265,
+    -45,
+    470,
+    470
+  ]
+}

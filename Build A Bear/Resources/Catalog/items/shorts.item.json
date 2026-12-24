@@ -1,0 +1,18 @@
+{
+  "id": "shorts",
+  "name": "Sunny Shorts",
+  "slot": "bottom",
+  "sortOrder": 520,
+  "layers": [
+    {
+      "asset": "item-shorts"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    230,
+    835,
+    540,
+    540
+  ]
+}

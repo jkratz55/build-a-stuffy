@@ -1,0 +1,18 @@
+{
+  "id": "doctor-bag",
+  "name": "Doctor Bag",
+  "slot": "heldLeft",
+  "sortOrder": 80,
+  "layers": [
+    {
+      "asset": "item-doctor-bag"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    85,
+    966,
+    260,
+    260
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "baker",
+  "name": "Baker",
+  "sortOrder": 70,
+  "items": [
+    "baker-apron",
+    "check-pants",
+    "chef-hat",
+    "cupcake"
+  ]
+}

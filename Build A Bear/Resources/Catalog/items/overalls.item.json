@@ -1,0 +1,18 @@
+{
+  "id": "overalls",
+  "name": "Overalls",
+  "slot": "fullBody",
+  "sortOrder": 510,
+  "layers": [
+    {
+      "asset": "item-overalls"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    150,
+    650,
+    700,
+    700
+  ]
+}

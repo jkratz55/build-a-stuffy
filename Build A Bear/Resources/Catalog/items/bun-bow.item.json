@@ -1,0 +1,18 @@
+{
+  "id": "bun-bow",
+  "name": "Ballet Bow",
+  "slot": "head",
+  "sortOrder": 40,
+  "layers": [
+    {
+      "asset": "item-bun-bow"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    300,
+    20,
+    400,
+    400
+  ]
+}

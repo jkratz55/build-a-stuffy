@@ -1,0 +1,13 @@
+{
+  "id": "rainbow-tee",
+  "name": "Rainbow Tee",
+  "slot": "top",
+  "sortOrder": 500,
+  "layers": [
+    {
+      "asset": "item-rainbow-tee"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": null
+}

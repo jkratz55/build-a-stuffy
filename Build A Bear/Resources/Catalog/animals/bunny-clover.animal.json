@@ -1,0 +1,11 @@
+{
+  "id": "bunny-clover",
+  "name": "Bunny",
+  "sortOrder": 60,
+  "layers": {
+    "back": "animal-bunny-clover-back",
+    "body": "animal-bunny-clover-body",
+    "head": "animal-bunny-clover-head",
+    "front": "animal-bunny-clover-front"
+  }
+}

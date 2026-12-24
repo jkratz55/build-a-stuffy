@@ -1,0 +1,18 @@
+{
+  "id": "storybook",
+  "name": "Storybook",
+  "slot": "heldLeft",
+  "sortOrder": 30,
+  "layers": [
+    {
+      "asset": "item-storybook"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    40,
+    965,
+    330,
+    330
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "space-suit",
+  "name": "Space Suit",
+  "slot": "fullBody",
+  "sortOrder": 50,
+  "layers": [
+    {
+      "asset": "item-space-suit"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    130,
+    619,
+    740,
+    740
+  ]
+}

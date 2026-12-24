@@ -1,0 +1,12 @@
+{
+  "id": "beach-day",
+  "name": "Beach Day",
+  "sortOrder": 120,
+  "items": [
+    "swimsuit",
+    "sun-hat",
+    "sunglasses",
+    "flip-flops",
+    "ice-cream"
+  ]
+}

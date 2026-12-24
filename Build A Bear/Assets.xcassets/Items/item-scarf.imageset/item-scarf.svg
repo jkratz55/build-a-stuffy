@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<line x1="554" y1="954" x2="557" y2="984" stroke="#FF2366" stroke-width="20" stroke-linecap="round"/>
+<line x1="554" y1="954" x2="557" y2="984" stroke="#FF759F" stroke-width="12" stroke-linecap="round"/>
+<line x1="574" y1="954" x2="577" y2="984" stroke="#FF2366" stroke-width="20" stroke-linecap="round"/>
+<line x1="574" y1="954" x2="577" y2="984" stroke="#FF759F" stroke-width="12" stroke-linecap="round"/>
+<line x1="594" y1="954" x2="597" y2="984" stroke="#FF2366" stroke-width="20" stroke-linecap="round"/>
+<line x1="594" y1="954" x2="597" y2="984" stroke="#FF759F" stroke-width="12" stroke-linecap="round"/>
+<line x1="614" y1="954" x2="617" y2="984" stroke="#FF2366" stroke-width="20" stroke-linecap="round"/>
+<line x1="614" y1="954" x2="617" y2="984" stroke="#FF759F" stroke-width="12" stroke-linecap="round"/>
+<line x1="555.1" y1="764.1" x2="584.9" y2="963.9" stroke="#FF3D78" stroke-width="100" stroke-linecap="butt"/>
+<line x1="556" y1="770" x2="584" y2="958" stroke="#FF8FB1" stroke-width="88" stroke-linecap="butt"/>
+<line x1="568.2" y1="852.1" x2="571.8" y2="875.9" stroke="#FFF6E9" stroke-width="88" stroke-linecap="butt"/>
+<line x1="576.1" y1="904.8" x2="579.6" y2="928.5" stroke="#FFF6E9" stroke-width="88" stroke-linecap="butt"/>
+<path d="M 348 673 A 262 237 0 0 0 652 673 A 152 127 0 0 1 348 673 Z" fill="#FF3D78" stroke="#FF3D78" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 348 673 A 262 237 0 0 0 652 673 A 152 127 0 0 1 348 673 Z" fill="#FF8FB1"/>
+<path d="M 401 706.4 L 383 747.1" fill="none" stroke="#FFF6E9" stroke-width="20" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M 449 719.5 L 431 779.2" fill="none" stroke="#FFF6E9" stroke-width="20" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M 497 724 L 479 791.8" fill="none" stroke="#FFF6E9" stroke-width="20" stroke-linecap="butt" stroke-linejoin="round"/>
+<ellipse cx="558" cy="772" rx="50" ry="44" fill="#FF3D78" transform="rotate(12 558 772)"/>
+<ellipse cx="558" cy="772" rx="44" ry="38" fill="#FF8FB1" transform="rotate(12 558 772)"/>
+<path d="M 540 752 Q 566 770 562 796" fill="none" stroke="#FF6695" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

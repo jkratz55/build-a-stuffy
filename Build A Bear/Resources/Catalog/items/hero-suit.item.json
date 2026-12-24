@@ -1,0 +1,18 @@
+{
+  "id": "hero-suit",
+  "name": "Hero Suit",
+  "slot": "fullBody",
+  "sortOrder": 20,
+  "layers": [
+    {
+      "asset": "item-hero-suit"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    110,
+    610,
+    780,
+    780
+  ]
+}

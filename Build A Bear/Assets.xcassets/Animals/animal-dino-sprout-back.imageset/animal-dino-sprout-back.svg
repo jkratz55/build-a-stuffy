@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<path d="M 684.7 1071.8 L 728.9 1027.5 Q 747.9 1008.5 751.7 1035.1 L 760.7 1097 Z" fill="#FF6F05" stroke="#FF6F05" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 781.8 1108.9 L 829.6 1082.7 Q 850 1071.5 846.2 1094.5 L 837.2 1148.3 Z" fill="#FF6F05" stroke="#FF6F05" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 850.6 1161.5 L 893.7 1149.2 Q 912.1 1143.9 904.3 1161.4 L 886 1202.3 Z" fill="#FF6F05" stroke="#FF6F05" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 684.7 1071.8 L 728.9 1027.5 Q 747.9 1008.5 751.7 1035.1 L 760.7 1097 Z" fill="#FF9E57"/>
+<path d="M 781.8 1108.9 L 829.6 1082.7 Q 850 1071.5 846.2 1094.5 L 837.2 1148.3 Z" fill="#FF9E57"/>
+<path d="M 850.6 1161.5 L 893.7 1149.2 Q 912.1 1143.9 904.3 1161.4 L 886 1202.3 Z" fill="#FF9E57"/>
+<path d="M 610 1056 C 740 1046 880 1130 934 1262 Q 944 1292 912 1288 C 820 1276 700 1250 610 1226 Z" fill="#419644" stroke="#419644" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 610 1056 C 740 1046 880 1130 934 1262 Q 944 1292 912 1288 C 820 1276 700 1250 610 1226 Z" fill="#7CCB7A"/>
+<path d="M 610 1226 C 700 1250 820 1276 912 1288 Q 930 1290 936 1276 C 820 1250 700 1214 610 1180 Z" fill="#57A85A"/>
+</svg>

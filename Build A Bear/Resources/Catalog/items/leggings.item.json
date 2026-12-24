@@ -1,0 +1,13 @@
+{
+  "id": "leggings",
+  "name": "Star Leggings",
+  "slot": "bottom",
+  "sortOrder": 500,
+  "layers": [
+    {
+      "asset": "item-leggings"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": null
+}

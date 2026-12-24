@@ -1,0 +1,11 @@
+{
+  "id": "bear-cocoa",
+  "name": "Cocoa Bear",
+  "sortOrder": 20,
+  "layers": {
+    "back": "animal-bear-cocoa-back",
+    "body": "animal-bear-cocoa-body",
+    "head": "animal-bear-cocoa-head",
+    "front": null
+  }
+}

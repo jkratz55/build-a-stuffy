@@ -1,0 +1,18 @@
+{
+  "id": "snow-pants",
+  "name": "Snow Pants",
+  "slot": "bottom",
+  "sortOrder": 110,
+  "layers": [
+    {
+      "asset": "item-snow-pants"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    220,
+    900,
+    560,
+    560
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rain-boots",
+  "name": "Froggy Rain Boots",
+  "slot": "feet",
+  "sortOrder": 60,
+  "layers": [
+    {
+      "asset": "item-rain-boots"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    235,
+    1057,
+    530,
+    530
+  ]
+}

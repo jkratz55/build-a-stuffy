@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<ellipse cx="345" cy="800" rx="80" ry="80" fill="#4CBDF5"/>
+<line x1="348.2" y1="794.9" x2="282" y2="901.7" stroke="#4CBDF5" stroke-width="160" stroke-linecap="butt"/>
+<ellipse cx="345" cy="800" rx="74" ry="74" fill="#9ED8F5"/>
+<line x1="345" y1="800" x2="285.2" y2="896.6" stroke="#9ED8F5" stroke-width="148" stroke-linecap="butt"/>
+<line x1="295.7" y1="879.7" x2="285.1" y2="896.7" stroke="#FFFFFF" stroke-width="148" stroke-linecap="butt"/>
+<ellipse cx="655" cy="800" rx="80" ry="80" fill="#4CBDF5"/>
+<line x1="651.8" y1="794.9" x2="718" y2="901.7" stroke="#4CBDF5" stroke-width="160" stroke-linecap="butt"/>
+<ellipse cx="655" cy="800" rx="74" ry="74" fill="#9ED8F5"/>
+<line x1="655" y1="800" x2="714.8" y2="896.6" stroke="#9ED8F5" stroke-width="148" stroke-linecap="butt"/>
+<line x1="704.3" y1="879.7" x2="714.9" y2="896.7" stroke="#FFFFFF" stroke-width="148" stroke-linecap="butt"/>
+<path d="M 290.3 1034 A 229 259 0 1 1 709.7 1034 Q 500 1056 290.3 1034 Z" fill="#4CBDF5" stroke="#4CBDF5" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 290.3 1034 A 229 259 0 1 1 709.7 1034 Q 500 1056 290.3 1034 Z" fill="#9ED8F5"/>
+<line x1="448" y1="812" x2="462" y2="700" stroke="#CDBFAB" stroke-width="42" stroke-linecap="round"/>
+<line x1="552" y1="812" x2="538" y2="700" stroke="#CDBFAB" stroke-width="42" stroke-linecap="round"/>
+<line x1="448" y1="812" x2="462" y2="700" stroke="#FFFEFB" stroke-width="30" stroke-linecap="round"/>
+<line x1="552" y1="812" x2="538" y2="700" stroke="#FFFEFB" stroke-width="30" stroke-linecap="round"/>
+<path d="M 436 798 Q 500 786 564 798 L 586 930 Q 650 944 702 966 L 690 1092 Q 688 1124 656 1126 Q 500 1142 344 1126 Q 312 1124 310 1092 L 298 966 Q 350 944 414 930 Z" fill="#CDBFAB" stroke="#CDBFAB" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 436 798 Q 500 786 564 798 L 586 930 Q 650 944 702 966 L 690 1092 Q 688 1124 656 1126 Q 500 1142 344 1126 Q 312 1124 310 1092 L 298 966 Q 350 944 414 930 Z" fill="#FFFEFB"/>
+<path d="M 318 986 Q 500 1010 682 986" fill="none" stroke="#FF8FB1" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M 500 904.3 C 447.3 870.3 474.5 829.5 500 858.4 C 525.5 829.5 552.7 870.3 500 904.3 Z" fill="#FF8FB1"/>
+<rect x="430" y="1020" width="140" height="84" rx="30" ry="30" fill="#CDBFAB"/>
+<rect x="436" y="1026" width="128" height="72" rx="24" ry="24" fill="#FFFEFB"/>
+<path d="M 450 1044 L 550 1044" fill="none" stroke="#CDBFAB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+</svg>

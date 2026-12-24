@@ -1,0 +1,18 @@
+{
+  "id": "rain-hat",
+  "name": "Rain Hat",
+  "slot": "head",
+  "sortOrder": 60,
+  "layers": [
+    {
+      "asset": "item-rain-hat"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    190,
+    -44,
+    620,
+    620
+  ]
+}

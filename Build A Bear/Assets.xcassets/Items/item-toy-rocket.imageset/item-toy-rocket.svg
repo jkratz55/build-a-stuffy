@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<g transform="translate(789 1010) rotate(12)">
+<path d="M -50 -52 Q -118 -8 -108 78 L -40 34 Z" fill="#FF2D5D" stroke="#FF2D5D" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 50 -52 Q 118 -8 108 78 L 40 34 Z" fill="#FF2D5D" stroke="#FF2D5D" stroke-width="12" stroke-linejoin="round"/>
+<path d="M -50 -52 Q -118 -8 -108 78 L -40 34 Z" fill="#FF7F9C"/>
+<path d="M 50 -52 Q 118 -8 108 78 L 40 34 Z" fill="#FF7F9C"/>
+<rect x="-38" y="20" width="76" height="42" rx="16" ry="16" fill="#936AEC"/>
+<rect x="-32" y="26" width="64" height="30" rx="10" ry="10" fill="#C9B6F2"/>
+<path d="M 0 -262 C 66 -198 70 -62 48 34 L -48 34 C -70 -62 -66 -198 0 -262 Z" fill="#AEBBD0" stroke="#AEBBD0" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 0 -262 C 66 -198 70 -62 48 34 L -48 34 C -70 -62 -66 -198 0 -262 Z" fill="#F7F9FD"/>
+<path d="M 0 -262 C 19.8 -242.8 34 -217.2 43.6 -189 Q 0 -204 -43.6 -189 C -34 -217.2 -19.8 -242.8 0 -262 Z" fill="#FF7F9C"/>
+<path d="M -55 -36 Q 0 -22 55 -36" fill="none" stroke="#7CC4EC" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/>
+<ellipse cx="0" cy="-112" rx="38" ry="38" fill="#AEBBD0"/>
+<ellipse cx="0" cy="-112" rx="32" ry="32" fill="#FFFFFF"/>
+<ellipse cx="0" cy="-112" rx="22" ry="22" fill="#9ED8F5"/>
+<ellipse cx="-8" cy="-120" rx="7" ry="5" fill="#FFFFFF" transform="rotate(-30 -8 -120)" opacity="0.8"/>
+</g>
+</svg>

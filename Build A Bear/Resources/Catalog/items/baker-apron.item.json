@@ -1,0 +1,18 @@
+{
+  "id": "baker-apron",
+  "name": "Baker Apron",
+  "slot": "top",
+  "sortOrder": 70,
+  "layers": [
+    {
+      "asset": "item-baker-apron"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    180,
+    582,
+    640,
+    640
+  ]
+}

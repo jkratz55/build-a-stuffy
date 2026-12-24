@@ -1,0 +1,20 @@
+{
+  "id": "space-helmet",
+  "name": "Space Helmet",
+  "slot": "head",
+  "sortOrder": 50,
+  "layers": [
+    {
+      "asset": "item-space-helmet"
+    }
+  ],
+  "blocks": [
+    "face"
+  ],
+  "thumbnailCrop": [
+    60,
+    -2,
+    880,
+    880
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "party-tee",
+  "name": "Party Tee",
+  "slot": "top",
+  "sortOrder": 100,
+  "layers": [
+    {
+      "asset": "item-party-tee"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": null
+}

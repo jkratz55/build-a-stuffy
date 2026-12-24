@@ -1,0 +1,18 @@
+{
+  "id": "polka-skirt",
+  "name": "Polka Dot Skirt",
+  "slot": "bottom",
+  "sortOrder": 510,
+  "layers": [
+    {
+      "asset": "item-polka-skirt"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    195,
+    805,
+    610,
+    610
+  ]
+}

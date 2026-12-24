@@ -1,0 +1,18 @@
+{
+  "id": "cupcake",
+  "name": "Cupcake",
+  "slot": "heldRight",
+  "sortOrder": 70,
+  "layers": [
+    {
+      "asset": "item-cupcake"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    628,
+    765,
+    320,
+    320
+  ]
+}

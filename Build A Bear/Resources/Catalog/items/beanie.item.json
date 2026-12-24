@@ -1,0 +1,18 @@
+{
+  "id": "beanie",
+  "name": "Cozy Beanie",
+  "slot": "head",
+  "sortOrder": 110,
+  "layers": [
+    {
+      "asset": "item-beanie"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    295,
+    45,
+    410,
+    410
+  ]
+}

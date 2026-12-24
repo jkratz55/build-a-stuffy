@@ -1,0 +1,11 @@
+{
+  "id": "bear-honey",
+  "name": "Honey Bear",
+  "sortOrder": 10,
+  "layers": {
+    "back": "animal-bear-honey-back",
+    "body": "animal-bear-honey-body",
+    "head": "animal-bear-honey-head",
+    "front": null
+  }
+}

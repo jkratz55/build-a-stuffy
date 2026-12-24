@@ -1,0 +1,11 @@
+{
+  "id": "dino-sprout",
+  "name": "Dino",
+  "sortOrder": 120,
+  "layers": {
+    "back": "animal-dino-sprout-back",
+    "body": "animal-dino-sprout-body",
+    "head": "animal-dino-sprout-head",
+    "front": null
+  }
+}

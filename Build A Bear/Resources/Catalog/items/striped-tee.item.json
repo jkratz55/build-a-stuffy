@@ -1,0 +1,13 @@
+{
+  "id": "striped-tee",
+  "name": "Stripy Tee",
+  "slot": "top",
+  "sortOrder": 510,
+  "layers": [
+    {
+      "asset": "item-striped-tee"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": null
+}

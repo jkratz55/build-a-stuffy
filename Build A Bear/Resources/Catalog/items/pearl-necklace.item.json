@@ -1,0 +1,18 @@
+{
+  "id": "pearl-necklace",
+  "name": "Pearl Necklace",
+  "slot": "neck",
+  "sortOrder": 510,
+  "layers": [
+    {
+      "asset": "item-pearl-necklace"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    335,
+    600,
+    330,
+    330
+  ]
+}

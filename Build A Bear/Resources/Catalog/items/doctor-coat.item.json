@@ -1,0 +1,18 @@
+{
+  "id": "doctor-coat",
+  "name": "Doctor Coat",
+  "slot": "top",
+  "sortOrder": 80,
+  "layers": [
+    {
+      "asset": "item-doctor-coat"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    130,
+    542,
+    740,
+    740
+  ]
+}

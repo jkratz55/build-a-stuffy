@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<rect x="0" y="0" width="1000" height="1500" rx="0" ry="0" fill="#FFFFFF"/>
+<line x1="345" y1="800" x2="215" y2="1010" stroke="#A9A9B4" stroke-width="132" stroke-linecap="round"/>
+<line x1="655" y1="800" x2="785" y2="1010" stroke="#A9A9B4" stroke-width="132" stroke-linecap="round"/>
+<line x1="415" y1="1120" x2="400" y2="1330" stroke="#A9A9B4" stroke-width="152" stroke-linecap="round"/>
+<line x1="585" y1="1120" x2="600" y2="1330" stroke="#A9A9B4" stroke-width="152" stroke-linecap="round"/>
+<ellipse cx="500" cy="930" rx="221" ry="251" fill="#A9A9B4"/>
+<ellipse cx="395" cy="1355" rx="111" ry="68" fill="#A9A9B4"/>
+<ellipse cx="605" cy="1355" rx="111" ry="68" fill="#A9A9B4"/>
+<ellipse cx="500" cy="480" rx="276" ry="251" fill="#A9A9B4"/>
+<line x1="345" y1="800" x2="215" y2="1010" stroke="#D8D8DE" stroke-width="120" stroke-linecap="round"/>
+<line x1="655" y1="800" x2="785" y2="1010" stroke="#D8D8DE" stroke-width="120" stroke-linecap="round"/>
+<line x1="415" y1="1120" x2="400" y2="1330" stroke="#D8D8DE" stroke-width="140" stroke-linecap="round"/>
+<line x1="585" y1="1120" x2="600" y2="1330" stroke="#D8D8DE" stroke-width="140" stroke-linecap="round"/>
+<ellipse cx="500" cy="930" rx="215" ry="245" fill="#D8D8DE"/>
+<ellipse cx="395" cy="1355" rx="105" ry="62" fill="#D8D8DE"/>
+<ellipse cx="605" cy="1355" rx="105" ry="62" fill="#D8D8DE"/>
+<ellipse cx="500" cy="480" rx="270" ry="245" fill="#D8D8DE"/>
+<path d="M 20 235 L 980 235" fill="none" stroke="#E0457B" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="24" y="227" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">crown y=235</text>
+<path d="M 20 465 L 980 465" fill="none" stroke="#E0457B" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="24" y="457" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">eye line y=465</text>
+<path d="M 20 715 L 980 715" fill="none" stroke="#E0457B" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="24" y="707" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">neck y=715</text>
+<path d="M 20 990 L 980 990" fill="none" stroke="#E0457B" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="24" y="982" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">waist y=990</text>
+<path d="M 20 1100 L 980 1100" fill="none" stroke="#E0457B" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="24" y="1092" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">hip y=1100</text>
+<path d="M 20 1420 L 980 1420" fill="none" stroke="#E0457B" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="24" y="1412" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">ground y=1420</text>
+<path d="M 20 330 L 980 330" fill="none" stroke="#E0457B" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="24" y="322" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">headwear zone y=40-330</text>
+<path d="M 20 40 L 980 40" fill="none" stroke="#E0457B" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start"></text>
+<path d="M 500 0 L 500 1500" fill="none" stroke="#E0457B" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<ellipse cx="405" cy="465" rx="8" ry="8" fill="#E0457B"/>
+<text x="417" y="491" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">eye (405, 465)</text>
+<ellipse cx="595" cy="465" rx="8" ry="8" fill="#E0457B"/>
+<text x="607" y="491" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">eye (595, 465)</text>
+<ellipse cx="500" cy="535" rx="8" ry="8" fill="#E0457B"/>
+<text x="512" y="561" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">nose (500, 535)</text>
+<ellipse cx="500" cy="560" rx="8" ry="8" fill="#E0457B"/>
+<text x="512" y="586" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">muzzle (500, 560)</text>
+<ellipse cx="345" cy="800" rx="8" ry="8" fill="#E0457B"/>
+<text x="357" y="826" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">shoulder (345, 800)</text>
+<ellipse cx="655" cy="800" rx="8" ry="8" fill="#E0457B"/>
+<text x="667" y="826" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">shoulder (655, 800)</text>
+<ellipse cx="215" cy="1010" rx="8" ry="8" fill="#E0457B"/>
+<text x="227" y="1036" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">paw (heldLeft) (215, 1010)</text>
+<ellipse cx="785" cy="1010" rx="8" ry="8" fill="#E0457B"/>
+<text x="797" y="1036" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">paw (heldRight) (785, 1010)</text>
+<ellipse cx="415" cy="1120" rx="8" ry="8" fill="#E0457B"/>
+<text x="427" y="1146" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">hip (415, 1120)</text>
+<ellipse cx="400" cy="1330" rx="8" ry="8" fill="#E0457B"/>
+<text x="412" y="1356" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">ankle (400, 1330)</text>
+<ellipse cx="395" cy="1355" rx="8" ry="8" fill="#E0457B"/>
+<text x="407" y="1381" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">foot (395, 1355)</text>
+<rect x="690" y="1040" width="150" height="170" fill="none" stroke="#E0457B" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="846" y="1130" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="start">tail zone</text>
+<text x="980" y="1480" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#E0457B" text-anchor="end">artboard 1000 x 1500 - head ellipse (500,480) 270x245 - torso ellipse (500,930) 215x245</text>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "id": "baseball-cap",
+  "name": "Baseball Cap",
+  "slot": "head",
+  "sortOrder": 500,
+  "layers": [
+    {
+      "asset": "item-baseball-cap"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    300,
+    70,
+    400,
+    400
+  ]
+}

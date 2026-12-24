@@ -1,0 +1,18 @@
+{
+  "id": "toy-rocket",
+  "name": "Toy Rocket",
+  "slot": "heldRight",
+  "sortOrder": 50,
+  "layers": [
+    {
+      "asset": "item-toy-rocket"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    567,
+    720,
+    420,
+    420
+  ]
+}

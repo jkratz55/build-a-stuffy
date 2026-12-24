@@ -1,0 +1,18 @@
+{
+  "id": "mary-janes",
+  "name": "Strap Shoes",
+  "slot": "feet",
+  "sortOrder": 510,
+  "layers": [
+    {
+      "asset": "item-mary-janes"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    240,
+    1090,
+    520,
+    520
+  ]
+}

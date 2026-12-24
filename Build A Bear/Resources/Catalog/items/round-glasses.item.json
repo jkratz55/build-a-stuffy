@@ -1,0 +1,18 @@
+{
+  "id": "round-glasses",
+  "name": "Round Glasses",
+  "slot": "face",
+  "sortOrder": 500,
+  "layers": [
+    {
+      "asset": "item-round-glasses"
+    }
+  ],
+  "blocks": [],
+  "thumbnailCrop": [
+    220,
+    190,
+    560,
+    560
+  ]
+}
